@@ -1,0 +1,139 @@
+# Sources and IT filter for the Ethiopia IT Job Alert Engine.
+# Run `python job_engine.py --check` to see which sources work from your machine.
+# Add/remove sources freely. Types: auto (default), html, rss, telegram.
+#   auto     = tries WordPress API + /feed/ + a link scan of every URL
+#   telegram = public channel preview pages (https://t.me/s/<channel>)
+
+defaults:
+  delay_seconds: 1.0        # minimum gap between two requests to the SAME website (politeness)
+  workers: 8                # sources scraped in parallel
+  detail_workers: 6         # job pages opened in parallel
+  max_detail_fetches: 60    # job pages opened per run (deadline, location, qualification)
+  search_terms: ["computer science", "software", "information technology", "ICT", "information systems"]
+
+max_age_days: 30        # ignore posts older than this when a date is available
+
+# Ranking inside the e-mail: higher score = listed first. Edit patterns to match your interests.
+ranking:
+  it_bonus: 5
+  recent_days: 2
+  recent_bonus: 1
+  deadline_soon_days: 7
+  deadline_soon_bonus: 2
+  patterns:
+    - {pattern: "software|developer|programmer|data (scientist|analyst|engineer)|cyber", points: 3}
+    - {pattern: "lecturer|instructor|assistant professor", points: 2}
+    - {pattern: "addis ababa", points: 1}
+    - {pattern: "graduate assistant|fresh graduate|junior", points: 1}
+
+# Case-insensitive regex fragments (matched on whole words)
+keywords:
+  - computer\s+(science|engineering|technician|programming|network\w*)
+  - software
+  - information\s+(system|systems|technology|science|security)
+  - ict
+  - cyber\s*security
+  - (web|mobile|app|application|full[\s-]?stack|front[\s-]?end|back[\s-]?end)\s+(developer|development|designer|programmer|engineer)
+  - (programmer|developer)
+  - (network|system|systems|database|server|cloud|it|ict)\s+(administrator|admin|engineer|officer|expert|specialist|technician|analyst|manager|support|assistant|coordinator)
+  - data\s+(scientist|analyst|engineer|science|base|warehouse)
+  - database
+  - (artificial\s+intelligence|machine\s+learning|deep\s+learning)
+  - devops
+  - (ui|ux)(/(ui|ux))?\s+(designer|design)
+  - (software|qa|quality\s+assurance)\s+(tester|testing|engineer)
+  - (help\s*desk|technical\s+support|it\s+support)
+  - (erp|crm|gis|sap)\s+(officer|expert|specialist|developer|analyst|administrator)
+  - (mis|management\s+information)\s+(officer|expert|specialist|system)
+  - (electronics\s+and\s+)?communication\s+engineer
+  - telecom\w*\s+engineer
+  - ኮምፒውተር
+  - ሶፍትዌር
+  - መረጃ\s*ቴክኖሎጂ
+  - ኢንፎርሜሽን
+
+# Used for universities/colleges (sources with all_jobs: true): collect EVERY vacancy, not only IT.
+# A link must still look like a job notice, so news and menu links are skipped.
+academic_job_words: [vacanc, recruit, lecturer, instructor, professor, position, "\\bjobs?\\b", hiring, trainer, "assistant\\s+(lecturer|professor|registrar)", "\\bofficer\\b", "\\bexpert\\b", technician, secretary, accountant, librarian, "\\bdean\\b", "\\bdirector\\b", "\\bhead\\b", ቅጥር, ክፍት]
+
+# Short all-caps terms matched case-sensitively as whole words
+case_sensitive_keywords: ["IT", "ICT", "MIS", "CS", "DBA", "SWE"]
+
+# Titles containing these are dropped (tenders, courses, scholarships, ...)
+exclude: ["career (center|centre|development|services|fair)", "job fair", result, schedule, timetable, tender, bid, procurement, scholarship, admission, workshop, webinar, "call for papers?", conference, "short course", "training program\\w*", "request for quotation", rfq, rfp]
+
+# For university/college sites: a page link must also look like a job notice
+job_words: [vacanc, recruit, lecturer, instructor, professor, position, job, career, hiring, "announcement", apply, trainer, officer, expert, technician, assistant, ቅጥር, ክፍት, ማስታወቂያ]
+
+sources:
+  # ------------------------------------------------------------ Job boards
+  - name: Etcareers
+    urls: ["https://etcareers.com/", "https://etcareers.com/jobs"]
+    search_urls: ["https://etcareers.com/?s={q}"]
+  - name: Ethiojobs
+    urls: ["https://www.ethiojobs.net/"]
+  - name: Ethiopian Reporter Jobs
+    urls: ["https://www.ethiopianreporterjobs.com/"]
+    search_urls: ["https://www.ethiopianreporterjobs.com/?s={q}"]
+  - name: GeezJobs
+    urls: ["https://www.geezjobs.com/"]
+  - name: JustJobSet
+    urls: ["https://justjobset.com/"]
+    search_urls: ["https://justjobset.com/?s={q}"]
+  - name: Ethiopian Airlines careers (incl. Aviation University)
+    urls: ["https://corporate.ethiopianairlines.com/AboutEthiopian/careers/vacancies"]
+
+  # ------------------------------------------------ Telegram job channels
+  - name: Telegram - Ethiojobs
+    type: telegram
+    urls: ["https://t.me/s/ethiojobsofficial"]
+  - name: Telegram - Michu Jobs (#ICT)
+    type: telegram
+    urls: ["https://t.me/s/michujobs", "https://t.me/s/michujobs?q=%23ict"]
+  - name: Telegram - Etcareers
+    type: telegram
+    urls: ["https://t.me/s/EtcareersJobs"]
+  - name: Telegram - All In One Ethio Jobs
+    type: telegram
+    urls: ["https://t.me/s/AllInOneEthioJobs"]
+  - name: Telegram - Ethiojob1vacancy
+    type: telegram
+    urls: ["https://t.me/s/Ethiojob1vacancy"]
+
+  # ------------------------------------------- Public universities (official)
+  # all_jobs: true = every kind of vacancy (lecturers, admin, finance, technicians...), IT ones tagged [IT]
+  # Homepage URLs; add a specific /vacancy or /announcements page when you find one.
+  - {name: Addis Ababa University, require_job_word: true, all_jobs: true, urls: ["https://www.aau.edu.et/", "https://www.aau.edu.et/vacancy/"]}
+  - {name: Addis Ababa Science and Technology University, require_job_word: true, all_jobs: true, urls: ["https://www.aastu.edu.et/"]}
+  - {name: Adama Science and Technology University, require_job_word: true, all_jobs: true, urls: ["https://www.astu.edu.et/"]}
+  - {name: Bahir Dar University, require_job_word: true, all_jobs: true, urls: ["https://www.bdu.edu.et/"]}
+  - {name: Jimma University, require_job_word: true, all_jobs: true, urls: ["https://www.ju.edu.et/"]}
+  - {name: Hawassa University, require_job_word: true, all_jobs: true, urls: ["https://www.hu.edu.et/"]}
+  - {name: Mekelle University, require_job_word: true, all_jobs: true, urls: ["https://www.mu.edu.et/"]}
+  - {name: University of Gondar, require_job_word: true, all_jobs: true, urls: ["https://www.uog.edu.et/"]}
+  - {name: Haramaya University, require_job_word: true, all_jobs: true, urls: ["https://www.haramaya.edu.et/"]}
+  - {name: Debre Berhan University, require_job_word: true, all_jobs: true, urls: ["https://www.dbu.edu.et/"]}
+  - {name: Debre Markos University, require_job_word: true, all_jobs: true, urls: ["https://www.dmu.edu.et/"]}
+  - {name: Debre Tabor University, require_job_word: true, all_jobs: true, urls: ["https://www.dtu.edu.et/"]}
+  - {name: Arba Minch University, require_job_word: true, all_jobs: true, urls: ["https://www.amu.edu.et/"]}
+  - {name: Wolaita Sodo University, require_job_word: true, all_jobs: true, urls: ["https://www.wsu.edu.et/"]}
+  - {name: Wollo University, require_job_word: true, all_jobs: true, urls: ["https://www.wu.edu.et/"]}
+  - {name: Woldia University, require_job_word: true, all_jobs: true, urls: ["https://www.wldu.edu.et/"]}
+  - {name: Dilla University, require_job_word: true, all_jobs: true, urls: ["https://www.du.edu.et/"]}
+  - {name: Dire Dawa University, require_job_word: true, all_jobs: true, urls: ["https://www.ddu.edu.et/"]}
+  - {name: Ambo University, require_job_word: true, all_jobs: true, urls: ["https://www.ambou.edu.et/"]}
+  - {name: Bule Hora University, require_job_word: true, all_jobs: true, urls: ["https://www.bhu.edu.et/"]}
+  - {name: Madda Walabu University, require_job_word: true, all_jobs: true, urls: ["https://www.mwu.edu.et/"]}
+  - {name: Mizan-Tepi University, require_job_word: true, all_jobs: true, urls: ["https://www.mtu.edu.et/"]}
+  - {name: Assosa University, require_job_word: true, all_jobs: true, urls: ["https://www.asu.edu.et/"]}
+  - {name: Jigjiga University, require_job_word: true, all_jobs: true, urls: ["https://www.jju.edu.et/"]}
+  - {name: Wolkite University, require_job_word: true, all_jobs: true, urls: ["https://www.wku.edu.et/"]}
+  - {name: Ethiopian Civil Service University, require_job_word: true, all_jobs: true, urls: ["https://www.ecsu.edu.et/"]}
+
+  # -------------------------------------- Private universities and colleges
+  - {name: St. Mary's University, require_job_word: true, all_jobs: true, urls: ["https://www.smuc.edu.et/"]}
+  - {name: Unity University, require_job_word: true, all_jobs: true, urls: ["https://www.unity.edu.et/"]}
+  - {name: Admas University, require_job_word: true, all_jobs: true, urls: ["https://www.admasuniversity.edu.et/"]}
+  - {name: HiLCoE School of Computer Science, require_job_word: true, all_jobs: true, urls: ["https://www.hilcoe.net/"]}
+  - {name: American College of Technology, require_job_word: true, all_jobs: true, urls: ["https://actjobs.et/jobs"]}
+  - {name: Hope Enterprise University College, require_job_word: true, all_jobs: true, urls: ["https://www.heuc.edu.et/"]}
