@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "15 */3 * * *"   # every 3 hours (UTC); change to "0 5 * * *" for once a day (08:00 Addis)
   workflow_dispatch: {}       # lets you press "Run workflow" manually
+  push:                       # also runs when this workflow file itself is changed
+    branches: [main]
+    paths: [".github/workflows/job-alerts.yml"]
 
 permissions:
   contents: write             # needed to save state/seen.json between runs
