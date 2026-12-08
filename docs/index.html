@@ -32,13 +32,10 @@ const SOURCES = [{"name": "Etcareers", "group": "Job boards", "down": false}, {"
 const counts = {}; JOBS.forEach(j => counts[j.source] = (counts[j.source] || 0) + 1);
 const known = new Set(SOURCES.map(s => s.name));
 const extra = Object.keys(counts).filter(n => !known.has(n)).sort().map(n => ({name: n, group: "Other", down: false}));
-const groups = {};
-[...SOURCES, ...extra].forEach(s => (groups[s.group] = groups[s.group] || []).push(s));
-Object.entries(groups).forEach(([g, items]) => {
-  const og = document.createElement("optgroup"); og.label = g;
-  items.forEach(s => { const o = document.createElement("option"); o.value = s.name;
-    o.textContent = s.name + " (" + (counts[s.name] || 0) + ")" + (s.down ? " - site unreachable" : ""); og.appendChild(o); });
-  $("src").appendChild(og);
+[...SOURCES, ...extra].sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
+  const o = document.createElement("option"); o.value = s.name;
+  o.textContent = s.name + " (" + (counts[s.name] || 0) + ")" + (s.down ? " - site unreachable" : "");
+  $("src").appendChild(o);
 });
 $("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
