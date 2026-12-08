@@ -127,7 +127,9 @@ class PipelineTests(unittest.TestCase):
     def run_main(self, state, extra, send=None):
         cfgfile = Path(state).parent / "c.yaml"
         cfgfile.write_text(yaml.safe_dump(self.cfg), encoding="utf-8")
-        with mock.patch.object(je, "send_email", send or mock.Mock()) as s:
+        # ROOT is redirected so tests can never write docs/ or preview.html into the real project
+        with mock.patch.object(je, "ROOT", Path(state).parent), \
+                mock.patch.object(je, "send_email", send or mock.Mock()) as s:
             code = je.main(["--config", str(cfgfile), "--state", state] + extra,
                            fetch=fake_fetch_factory(self.pages))
         return code, s
@@ -171,8 +173,9 @@ class PipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             cfgfile = Path(d) / "c.yaml"
             cfgfile.write_text(yaml.safe_dump(self.cfg), encoding="utf-8")
-            code = je.main(["--config", str(cfgfile), "--state", str(Path(d) / "s.json")],
-                           fetch=fake_fetch_factory({}))
+            with mock.patch.object(je, "ROOT", Path(d)):
+                code = je.main(["--config", str(cfgfile), "--state", str(Path(d) / "s.json")],
+                               fetch=fake_fetch_factory({}))
             self.assertEqual(code, 1)
 
     def test_email_render(self):
