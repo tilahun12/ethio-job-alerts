@@ -465,19 +465,14 @@ class SslFallbackTests(unittest.TestCase):
 
 
 class SourceDropdownTests(unittest.TestCase):
-    def test_every_configured_source_is_listed_and_hosts_resolve_to_names(self):
+    def test_hosts_resolve_to_configured_source_names(self):
         old = {"title": "Vacancy.pdf", "url": "https://www.amu.edu.et/files/v.pdf", "source": "amu.edu.et", "sent": "2026-12-08T00:00:00+00:00"}
         tg = {"title": "IT Officer", "url": "https://t.me/ethiojobsofficial/18090", "source": "t.me", "sent": "2026-12-08T00:00:00+00:00"}
-        state = {"archive": [old, tg], "health": {"Jimma University": {"fail_since": "2026-12-01T00:00:00+00:00"}}}
         with tempfile.TemporaryDirectory() as d:
-            je.build_site(state, Path(d), CFG)
+            je.build_site({"archive": [old, tg]}, Path(d), CFG)
             rows = {r["url"]: r["source"] for r in json.loads((Path(d) / "jobs.json").read_text(encoding="utf-8"))}
-            html = (Path(d) / "index.html").read_text(encoding="utf-8")
         self.assertEqual(rows["https://www.amu.edu.et/files/v.pdf"], "Arba Minch University")
         self.assertEqual(rows["https://t.me/ethiojobsofficial/18090"], "Telegram - Ethiojobs")
-        for src in CFG["sources"]:
-            self.assertIn(json.dumps(src["name"], ensure_ascii=False), html, src["name"])
-        self.assertIn('"down": true', html.split("const SOURCES = ")[1].split(";")[0].replace('"down":true', '"down": true'))
 
 
 class SenderTests(unittest.TestCase):

@@ -28,15 +28,13 @@ const JOBS = [{"also_on": [], "date": "2026-12-08T05:27:35+00:00", "deadline": "
 const $ = id => document.getElementById(id);
 const today = new Date(); today.setHours(0,0,0,0);
 const left = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
-const SOURCES = [{"name": "Etcareers", "group": "Job boards", "down": false}, {"name": "Ethiojobs", "group": "Job boards", "down": false}, {"name": "Ethiopian Reporter Jobs", "group": "Job boards", "down": true}, {"name": "GeezJobs", "group": "Job boards", "down": false}, {"name": "JustJobSet", "group": "Job boards", "down": false}, {"name": "Ethiopian Airlines careers (incl. Aviation University)", "group": "Job boards", "down": false}, {"name": "Telegram - Ethiojobs", "group": "Telegram channels", "down": false}, {"name": "Telegram - Michu Jobs (#ICT)", "group": "Telegram channels", "down": false}, {"name": "Telegram - Etcareers", "group": "Telegram channels", "down": false}, {"name": "Telegram - All In One Ethio Jobs", "group": "Telegram channels", "down": false}, {"name": "Telegram - Ethiojob1vacancy", "group": "Telegram channels", "down": false}, {"name": "Addis Ababa University", "group": "Universities & colleges", "down": false}, {"name": "Addis Ababa Science and Technology University", "group": "Universities & colleges", "down": false}, {"name": "Adama Science and Technology University", "group": "Universities & colleges", "down": false}, {"name": "Bahir Dar University", "group": "Universities & colleges", "down": false}, {"name": "Jimma University", "group": "Universities & colleges", "down": true}, {"name": "Hawassa University", "group": "Universities & colleges", "down": false}, {"name": "Mekelle University", "group": "Universities & colleges", "down": false}, {"name": "University of Gondar", "group": "Universities & colleges", "down": false}, {"name": "Haramaya University", "group": "Universities & colleges", "down": false}, {"name": "Debre Berhan University", "group": "Universities & colleges", "down": false}, {"name": "Debre Markos University", "group": "Universities & colleges", "down": false}, {"name": "Debre Tabor University", "group": "Universities & colleges", "down": false}, {"name": "Arba Minch University", "group": "Universities & colleges", "down": false}, {"name": "Wolaita Sodo University", "group": "Universities & colleges", "down": false}, {"name": "Wollo University", "group": "Universities & colleges", "down": false}, {"name": "Woldia University", "group": "Universities & colleges", "down": false}, {"name": "Dilla University", "group": "Universities & colleges", "down": false}, {"name": "Dire Dawa University", "group": "Universities & colleges", "down": true}, {"name": "Ambo University", "group": "Universities & colleges", "down": true}, {"name": "Bule Hora University", "group": "Universities & colleges", "down": true}, {"name": "Madda Walabu University", "group": "Universities & colleges", "down": false}, {"name": "Mizan-Tepi University", "group": "Universities & colleges", "down": false}, {"name": "Assosa University", "group": "Universities & colleges", "down": true}, {"name": "Jigjiga University", "group": "Universities & colleges", "down": false}, {"name": "Wolkite University", "group": "Universities & colleges", "down": true}, {"name": "Ethiopian Civil Service University", "group": "Universities & colleges", "down": true}, {"name": "St. Mary's University", "group": "Universities & colleges", "down": false}, {"name": "Unity University", "group": "Universities & colleges", "down": true}, {"name": "Admas University", "group": "Universities & colleges", "down": true}, {"name": "HiLCoE School of Computer Science", "group": "Universities & colleges", "down": false}, {"name": "American College of Technology", "group": "Universities & colleges", "down": true}, {"name": "Hope Enterprise University College", "group": "Universities & colleges", "down": false}];
-const counts = {}; JOBS.forEach(j => counts[j.source] = (counts[j.source] || 0) + 1);
-const known = new Set(SOURCES.map(s => s.name));
-const extra = Object.keys(counts).filter(n => !known.has(n)).sort().map(n => ({name: n, group: "Other", down: false}));
-[...SOURCES, ...extra].sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
-  const o = document.createElement("option"); o.value = s.name;
-  o.textContent = s.name + " (" + (counts[s.name] || 0) + ")" + (s.down ? " - site unreachable" : "");
-  $("src").appendChild(o);
-});
+function buildSources() {            // only sources that currently have open vacancies, with their count
+  const showExpired = $("exp").checked, current = $("src").value, counts = {};
+  JOBS.forEach(j => { const dl = left(j.deadline); if (showExpired || dl === null || dl >= 0) counts[j.source] = (counts[j.source] || 0) + 1; });
+  $("src").replaceChildren(new Option("All sources", ""));
+  Object.keys(counts).sort((a, b) => a.localeCompare(b)).forEach(n => $("src").appendChild(new Option(n + " (" + counts[n] + ")", n)));
+  $("src").value = counts[current] ? current : "";
+}
 $("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 function render() {
@@ -66,5 +64,6 @@ function render() {
     list.appendChild(c);
   });
 }
-["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); render();
+$("exp").addEventListener("input", buildSources);
+["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); buildSources(); render();
 </script></body></html>

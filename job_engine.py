@@ -901,15 +901,13 @@ const JOBS = __DATA__;
 const $ = id => document.getElementById(id);
 const today = new Date(); today.setHours(0,0,0,0);
 const left = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
-const SOURCES = __SOURCES__;
-const counts = {}; JOBS.forEach(j => counts[j.source] = (counts[j.source] || 0) + 1);
-const known = new Set(SOURCES.map(s => s.name));
-const extra = Object.keys(counts).filter(n => !known.has(n)).sort().map(n => ({name: n, group: "Other", down: false}));
-[...SOURCES, ...extra].sort((a, b) => a.name.localeCompare(b.name)).forEach(s => {
-  const o = document.createElement("option"); o.value = s.name;
-  o.textContent = s.name + " (" + (counts[s.name] || 0) + ")" + (s.down ? " - site unreachable" : "");
-  $("src").appendChild(o);
-});
+function buildSources() {            // only sources that currently have open vacancies, with their count
+  const showExpired = $("exp").checked, current = $("src").value, counts = {};
+  JOBS.forEach(j => { const dl = left(j.deadline); if (showExpired || dl === null || dl >= 0) counts[j.source] = (counts[j.source] || 0) + 1; });
+  $("src").replaceChildren(new Option("All sources", ""));
+  Object.keys(counts).sort((a, b) => a.localeCompare(b)).forEach(n => $("src").appendChild(new Option(n + " (" + counts[n] + ")", n)));
+  $("src").value = counts[current] ? current : "";
+}
 $("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 function render() {
@@ -939,7 +937,8 @@ function render() {
     list.appendChild(c);
   });
 }
-["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); render();
+$("exp").addEventListener("input", buildSources);
+["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); buildSources(); render();
 </script></body></html>"""
 
 
@@ -970,29 +969,16 @@ def resolve_source(entry: dict, lookup: dict, names: set) -> str:
     return lookup.get(("host", host), entry.get("source", host))
 
 
-def site_sources(state: dict, cfg: dict) -> list[dict]:
-    health = state.get("health", {})
-    out = []
-    for s in cfg.get("sources", []):
-        if s.get("disabled"):
-            continue
-        group = ("Universities & colleges" if s.get("all_jobs")
-                 else "Telegram channels" if s.get("type") == "telegram" else "Job boards")
-        out.append({"name": s["name"], "group": group, "down": bool(health.get(s["name"], {}).get("fail_since"))})
-    return out
-
-
 def build_site(state: dict, out_dir: Path, cfg: Optional[dict] = None) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
     jobs = sorted((dict(r) for r in state.get("archive", [])), key=lambda r: r.get("sent", ""), reverse=True)
-    sources: list[dict] = []
     if cfg:
-        sources = site_sources(state, cfg)
-        lookup, names = source_lookup(cfg), {x["name"] for x in sources}
+        lookup = source_lookup(cfg)
+        names = {x["name"] for x in cfg.get("sources", []) if not x.get("disabled")}
         for r in jobs:
             r["source"] = resolve_source(r, lookup, names)
     esc = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
-    html = PAGE.replace("__DATA__", esc(jobs)).replace("__SOURCES__", esc(sources))
+    html = PAGE.replace("__DATA__", esc(jobs))
     (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "jobs.json").write_text(json.dumps(jobs, indent=1, ensure_ascii=False), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
