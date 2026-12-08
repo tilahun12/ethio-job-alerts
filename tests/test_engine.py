@@ -421,6 +421,46 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue((Path(d) / "docs" / "index.html").exists())
 
 
+class SslFallbackTests(unittest.TestCase):
+    def _fetcher(self, fallback=True):
+        f = je.Fetcher(delay=0, retries=0, ssl_fallback=fallback)
+        calls = []
+        class S:
+            def get(self_, url, timeout=0, headers=None, verify=True):
+                calls.append(verify)
+                if verify:
+                    raise je.requests.exceptions.SSLError("CERTIFICATE_VERIFY_FAILED")
+                return mock.Mock(status_code=200, text="<html>ok</html>", encoding="utf-8", headers={})
+        f._session = lambda: S()
+        return f, calls
+
+    def test_retries_without_verification_and_remembers_host(self):
+        f, calls = self._fetcher()
+        self.assertEqual(f("https://www.ddu.edu.et/"), "<html>ok</html>")
+        self.assertEqual(calls, [True, False])
+        self.assertIn("www.ddu.edu.et", f.insecure_hosts)
+        f("https://www.ddu.edu.et/vacancies")
+        self.assertEqual(calls[-1], False)                       # no second failed attempt
+
+    def test_fallback_can_be_disabled(self):
+        f, _ = self._fetcher(fallback=False)
+        with self.assertRaises(je.FetchError):
+            f("https://www.ddu.edu.et/")
+
+    def test_jobs_from_insecure_hosts_are_flagged(self):
+        page = "<ul><li><a href='/v/1'>Vacancy: Lecturer in Computer Science</a></li></ul>"
+
+        class F(je.Fetcher):
+            def __call__(self, url):
+                self.insecure_hosts.add("u.et")          # as if the certificate check had failed
+                return page
+        cfg = {**CFG, "sources": [{"name": "U", "all_jobs": True, "type": "html", "urls": ["https://u.et/"]}]}
+        jobs, _ = je.collect(cfg, F(delay=0))
+        self.assertEqual(jobs[0].warn, je.CERT_WARNING)
+        _, html, text = je.render_email(jobs, [])
+        self.assertIn("WARNING", text)
+
+
 class SenderTests(unittest.TestCase):
     def test_web3forms_used_first_when_key_set(self):
         ok = mock.Mock(status_code=200, text="")

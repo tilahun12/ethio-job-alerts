@@ -43,11 +43,14 @@ from typing import Callable, Optional
 from urllib.parse import parse_qsl, quote, urlencode, urljoin, urlparse, urlunparse
 
 import requests
+import urllib3
 import yaml
 from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent
 UA = "Mozilla/5.0 (compatible; JobAlertScraper/2.0)"
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
+CERT_WARNING = "site certificate not trusted - open with care"
 GENERIC_LINK_TEXT = {
     "read more", "more", "apply", "apply now", "details", "view", "view details",
     "click here", "learn more", "see more", "continue reading", "view job",
@@ -91,6 +94,7 @@ class Job:
     score: float = 0.0
     also_on: list = field(default_factory=list)
     listed: bool = False              # found on a followed vacancy-listing page
+    warn: str = ""                    # e.g. the site's security certificate is not trusted
 
     @property
     def key(self) -> str:
@@ -114,8 +118,11 @@ class Job:
 # HTTP: parallel-safe, polite per host, conditional requests, dead-host breaker
 # --------------------------------------------------------------------------- #
 class Fetcher:
-    def __init__(self, timeout: int = 20, delay: float = 1.0, retries: int = 2, cache: Optional[dict] = None):
+    def __init__(self, timeout: int = 20, delay: float = 1.0, retries: int = 2, cache: Optional[dict] = None,
+                 ssl_fallback: bool = True):
         self.timeout, self.delay, self.retries = timeout, delay, retries
+        self.ssl_fallback = ssl_fallback
+        self.insecure_hosts: set[str] = set()        # hosts reached only without certificate checks
         self.cache = cache if cache is not None else {}     # url -> {"etag":..., "lm":...}
         self.dead_hosts: dict[str, str] = {}
         self._lock = threading.Lock()
@@ -156,7 +163,8 @@ class Fetcher:
         for attempt in range(self.retries + 1):
             self._throttle(host)
             try:
-                r = self._session().get(url, timeout=self.timeout, headers=headers)
+                r = self._session().get(url, timeout=self.timeout, headers=headers,
+                                        verify=host not in self.insecure_hosts)
                 if r.status_code == 304:
                     raise NotModified(url)
                 if r.status_code == 200:
@@ -172,6 +180,17 @@ class Fetcher:
                     break
             except NotModified:
                 raise
+            except requests.exceptions.SSLError as exc:
+                # broken/untrusted certificate (common on small university sites). We only READ public
+                # pages and send no credentials, so retry once without verification and flag the jobs.
+                if self.ssl_fallback and host not in self.insecure_hosts:
+                    with self._lock:
+                        self.insecure_hosts.add(host)
+                    return self._get(url, binary, conditional)      # same request, no certificate check
+                last = f"SSLError: {str(exc)[:100]}"
+                with self._lock:
+                    self.dead_hosts[host] = last
+                break
             except (requests.ConnectionError, requests.Timeout) as exc:
                 last = f"{type(exc).__name__}: {str(exc)[:100]}"
                 with self._lock:
@@ -663,6 +682,7 @@ def collect(cfg: dict, fetch: Callable[[str], str], state: Optional[dict] = None
 
     all_jobs: dict[str, Job] = {}
     report = []
+    insecure = getattr(fetch, "insecure_hosts", set())
     for src, raw, reachable, errors, unchanged, skipped in results:
         prio = src.get("priority", 0 if src.get("all_jobs") else (2 if src.get("type") == "telegram" else 1))
         matched, expired = [], 0
@@ -670,6 +690,8 @@ def collect(cfg: dict, fetch: Callable[[str], str], state: Optional[dict] = None
             if not matcher.accept(j, src):
                 continue
             j.priority = prio
+            if urlparse(j.url).netloc in insecure:
+                j.warn = CERT_WARNING
             j.it = matcher.is_it(f"{j.title} {j.snippet}")
             apply_fields(j, f"{j.title}. {j.snippet}")
             if j.deadline and j.deadline < today:
@@ -832,7 +854,7 @@ def archive_entry(j: Job, sent: str) -> dict:
             "date": j.date.isoformat() if j.date else None, "it": j.it,
             "deadline": j.deadline.isoformat() if j.deadline else None, "location": j.location,
             "qualification": j.qualification, "positions": j.positions, "score": j.score,
-            "also_on": j.also_on, "sent": sent}
+            "also_on": j.also_on, "warn": j.warn, "sent": sent}
 
 
 def backfill_archive(state: dict, cfg: dict) -> list[dict]:
@@ -901,6 +923,7 @@ function render() {
     const m = el("div", "meta"); if (j.it) m.appendChild(el("span", "b it", "IT"));
     const dl = left(j.deadline);
     if (dl !== null) m.appendChild(el("span", "b " + (dl < 0 ? "exp" : dl <= 7 ? "soon" : ""), dl < 0 ? "closed" : dl === 0 ? "closes today" : dl + " days left"));
+    if (j.warn) m.appendChild(el("span", "b soon", "certificate warning"));
     m.appendChild(document.createTextNode(j.source + (j.sent ? " - added " + j.sent.slice(0, 10) : ""))); c.appendChild(m);
     const bits = [j.deadline && "Deadline " + j.deadline, j.location && "Location: " + j.location, j.positions && "Positions: " + j.positions,
       j.qualification && "Qualification: " + j.qualification, j.also_on.length && "Also on: " + j.also_on.join(", ")].filter(Boolean);
@@ -939,6 +962,8 @@ def _detail_line(j: Job) -> str:
         bits.append(f"Qualification: {j.qualification}")
     if j.also_on:
         bits.append("Also on: " + ", ".join(j.also_on))
+    if j.warn:
+        bits.append("WARNING: " + j.warn)
     return " | ".join(bits)
 
 
@@ -1075,10 +1100,17 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
         save_state(state_path, state)
         print(f"Built docs/index.html with {build_site(state, ROOT / 'docs')} jobs.")
         return 0
-    fetch = fetch or Fetcher(delay=defaults.get("delay_seconds", 1.0), cache=state["http_cache"])
+    fetch = fetch or Fetcher(delay=defaults.get("delay_seconds", 1.0), cache=state["http_cache"],
+                             ssl_fallback=defaults.get("ssl_fallback", True))
     started = time.monotonic()
     jobs, report = collect(cfg, fetch, state)
     names = [r["name"] for r in report]
+
+    for r in report:
+        if not r["reachable"] and not r["skipped"]:
+            print(f"UNREACHABLE: {r['name']}: {(r['errors'] or ['no detail'])[0][:150]}")
+    if getattr(fetch, "insecure_hosts", None):
+        print("Reached without certificate check: " + ", ".join(sorted(fetch.insecure_hosts)))
 
     if args.check:
         print(f"{'SOURCE':42} {'OK':3} {'SCANNED':>7} {'MATCH':>6} {'EXPIRED':>7} {'304':>4}")
