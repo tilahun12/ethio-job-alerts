@@ -357,6 +357,40 @@ class NoiseFilterTests(unittest.TestCase):
         self.assertTrue(all(j.listed for j in jobs))
 
 
+class SecondRoundNoiseTests(unittest.TestCase):
+    src = {"all_jobs": True}
+
+    def test_departments_images_and_stale_files_rejected(self):
+        for title, url in [("Registrar Office", "https://u.et/registrar-office/"), ("Registrar", "https://u.et/registrar/"),
+                           ("Engineering and Maintenance Service", "https://u.et/engineering/"),
+                           ("Foreign Teachers and Students", "https://u.et/foreign/"),
+                           ("thumbnail_Vacancy Announcment.jpg", "https://u.et/files/t"),
+                           ("CDE Vacancy -2022.pdf", "https://u.et/files/cde.pdf")]:
+            j = je.Job(title, url, "U", listed=True)
+            self.assertFalse(M.accept(j, self.src), title)
+
+    def test_real_listed_vacancies_kept(self):
+        for title, url in [("Lecturer in Economics", "https://u.et/post/12"), ("Vacancy.pdf", "https://u.et/files/v.pdf"),
+                           ("Vacancy Post_Research Executive Director Position_2026.pdf", "https://u.et/files/r.pdf"),
+                           ("Detail of Vacancy Announcement", "https://u.et/files/d")]:
+            self.assertTrue(M.accept(je.Job(title, url, "U", listed=True), self.src), title)
+
+    def test_pdf_titles_become_readable(self):
+        job = je.Job("Vacancy.pdf", "https://u.et/files/v.pdf", "Jigjiga University")
+        class F:
+            def bytes(self, u): return b"x"
+        import types
+        sys.modules.setdefault("pypdf", types.ModuleType("pypdf"))
+        fake = types.ModuleType("pypdf")
+        class R:
+            def __init__(self, f): self.pages = [mock.Mock(extract_text=lambda: "Lecturer in Computer Science MSc required Deadline: " + (NOW + timedelta(days=9)).strftime("%B %d, %Y"))]
+        fake.PdfReader = R
+        with mock.patch.dict(sys.modules, {"pypdf": fake}):
+            je.enrich([job], F(), CFG)
+        self.assertTrue(job.title.startswith("Jigjiga University: Lecturer in Computer Science"))
+        self.assertIsNotNone(job.deadline)
+
+
 class SenderTests(unittest.TestCase):
     def test_web3forms_used_first_when_key_set(self):
         ok = mock.Mock(status_code=200, text="")

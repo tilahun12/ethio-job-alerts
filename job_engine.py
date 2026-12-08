@@ -378,6 +378,11 @@ class Matcher:
     def accept(self, job: Job, src: dict) -> bool:
         if self.skip_url.search(job.url) or self.is_generic(job.title):
             return False
+        if re.search(r"(?i)\.(jpe?g|png|gif|webp)\s*$", job.title):
+            return False
+        years = [int(y) for y in re.findall(r"\b(20\d\d)\b", job.title)]
+        if years and max(years) < date.today().year - 1:        # e.g. "Vacancy 2022.pdf"
+            return False
         all_jobs = bool(src.get("all_jobs"))          # university/college mode: every kind of vacancy
         text = job.title if src.get("match_in") == "title" else f"{job.title} {job.snippet}"
         if not all_jobs and not self.is_it(text):
@@ -387,8 +392,10 @@ class Matcher:
         if all_jobs:
             if self.academic_words and not self.academic_words.search(job.title):
                 return False
-            # must look like a vacancy: evidence in text/URL, or it came from a vacancy listing page
-            if not (job.listed or self.evidence.search(f"{job.title} {job.snippet} {job.url}")):
+            # must look like a vacancy: evidence in text/URL, or (from a vacancy listing page) a
+            # descriptive role title; one- or two-word titles ("Registrar Office") are departments
+            if not (self.evidence.search(f"{job.title} {job.snippet} {job.url}")
+                    or (job.listed and len(job.title.split()) >= 3)):
                 return False
         elif src.get("require_job_word") and self.job_words and not self.job_words.search(f"{job.title} {job.snippet}"):
             return False
@@ -707,11 +714,20 @@ def enrich(jobs: list[Job], fetch, cfg: dict) -> None:
     skip_src = {s["name"] for s in cfg["sources"] if s.get("detail") is False}
     targets = [j for j in jobs if j.kind != "telegram" and j.source not in skip_src][:cap]
 
+    def filename_title(j: Job) -> bool:
+        return bool(re.search(r"(?i)\.(pdf|docx?)\s*$|_", j.title))
+
     def work(j: Job):
+        is_file = filename_title(j)
         try:
             text = page_text(j.url, fetch)
         except Exception:
+            if is_file:
+                j.title = f"{j.source}: {j.title}"
             return
+        if is_file:                                  # "Vacancy.pdf" -> "<University>: first words of the notice"
+            first = " ".join(clean(text).split()[:18])
+            j.title = f"{j.source}: {first or j.title}"[:200]
         apply_fields(j, text)
         if len(j.snippet) < 40:
             j.snippet = clean(text)[:300]

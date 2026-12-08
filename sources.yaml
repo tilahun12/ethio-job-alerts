@@ -56,7 +56,7 @@ keywords:
 
 # Used for universities/colleges (sources with all_jobs: true): collect EVERY vacancy, not only IT.
 # A link must still look like a job notice, so news and menu links are skipped.
-academic_job_words: [vacanc, recruit, lecturer, instructor, professor, position, "\\bjobs?\\b", hiring, trainer, "assistant\\s+(lecturer|professor|registrar)", "\\bofficer\\b", "\\bexpert\\b", technician, secretary, accountant, librarian, "\\bdean\\b", "\\bdirector\\b", "\\bhead\\b", manager, coordinator, engineer, registrar, auditor, nurse, teacher, analyst, specialist, researcher, clerk, driver, guard, cleaner, "vice\\s+president", ቅጥር, ክፍት]
+academic_job_words: [vacanc, recruit, lecturer, instructor, professor, position, "\\bjobs?\\b", hiring, trainer, "assistant\\s+(lecturer|professor|registrar)", "\\bofficer\\b", "\\bexpert\\b", technician, secretary, accountant, librarian, "\\bdean\\b", "\\bdirector\\b", "\\bhead\\b", manager, coordinator, "engineers?\\b", "registrar\\b", auditor, nurse, analyst, specialist, researcher, clerk, driver, guard, cleaner, "vice\\s+president", ቅጥር, ክፍት]
 
 # Short all-caps terms matched case-sensitively as whole words
 case_sensitive_keywords: ["IT", "ICT", "MIS", "CS", "DBA", "SWE"]
