@@ -901,8 +901,18 @@ const JOBS = __DATA__;
 const $ = id => document.getElementById(id);
 const today = new Date(); today.setHours(0,0,0,0);
 const left = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
-const srcs = [...new Set(JOBS.map(j => j.source))].sort();
-srcs.forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; $("src").appendChild(o); });
+const SOURCES = __SOURCES__;
+const counts = {}; JOBS.forEach(j => counts[j.source] = (counts[j.source] || 0) + 1);
+const known = new Set(SOURCES.map(s => s.name));
+const extra = Object.keys(counts).filter(n => !known.has(n)).sort().map(n => ({name: n, group: "Other", down: false}));
+const groups = {};
+[...SOURCES, ...extra].forEach(s => (groups[s.group] = groups[s.group] || []).push(s));
+Object.entries(groups).forEach(([g, items]) => {
+  const og = document.createElement("optgroup"); og.label = g;
+  items.forEach(s => { const o = document.createElement("option"); o.value = s.name;
+    o.textContent = s.name + " (" + (counts[s.name] || 0) + ")" + (s.down ? " - site unreachable" : ""); og.appendChild(o); });
+  $("src").appendChild(og);
+});
 $("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
 function render() {
@@ -936,11 +946,57 @@ function render() {
 </script></body></html>"""
 
 
-def build_site(state: dict, out_dir: Path) -> int:
+def source_lookup(cfg: dict) -> dict:
+    """Map website host / Telegram channel -> the source's configured name."""
+    m: dict = {}
+    for s in cfg.get("sources", []):
+        for u in list(s.get("urls", [])) + [t.split("{q}")[0] for t in s.get("search_urls", [])]:
+            p = urlparse(u)
+            host = p.netloc.removeprefix("www.")
+            if host == "t.me":
+                parts = [x for x in p.path.split("/") if x]
+                if len(parts) >= 2 and parts[0] == "s":
+                    m[("tg", parts[1].lower())] = s["name"]
+            else:
+                m.setdefault(("host", host), s["name"])
+    return m
+
+
+def resolve_source(entry: dict, lookup: dict, names: set) -> str:
+    if entry.get("source") in names:
+        return entry["source"]
+    p = urlparse(entry["url"])
+    host = p.netloc.removeprefix("www.")
+    if host == "t.me":
+        parts = [x for x in p.path.split("/") if x]
+        return lookup.get(("tg", parts[0].lower()), entry.get("source", host)) if parts else entry.get("source", host)
+    return lookup.get(("host", host), entry.get("source", host))
+
+
+def site_sources(state: dict, cfg: dict) -> list[dict]:
+    health = state.get("health", {})
+    out = []
+    for s in cfg.get("sources", []):
+        if s.get("disabled"):
+            continue
+        group = ("Universities & colleges" if s.get("all_jobs")
+                 else "Telegram channels" if s.get("type") == "telegram" else "Job boards")
+        out.append({"name": s["name"], "group": group, "down": bool(health.get(s["name"], {}).get("fail_since"))})
+    return out
+
+
+def build_site(state: dict, out_dir: Path, cfg: Optional[dict] = None) -> int:
     out_dir.mkdir(parents=True, exist_ok=True)
-    jobs = sorted(state.get("archive", []), key=lambda r: r.get("sent", ""), reverse=True)
-    blob = json.dumps(jobs, ensure_ascii=False).replace("</", "<\\/")
-    (out_dir / "index.html").write_text(PAGE.replace("__DATA__", blob), encoding="utf-8")
+    jobs = sorted((dict(r) for r in state.get("archive", [])), key=lambda r: r.get("sent", ""), reverse=True)
+    sources: list[dict] = []
+    if cfg:
+        sources = site_sources(state, cfg)
+        lookup, names = source_lookup(cfg), {x["name"] for x in sources}
+        for r in jobs:
+            r["source"] = resolve_source(r, lookup, names)
+    esc = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
+    html = PAGE.replace("__DATA__", esc(jobs)).replace("__SOURCES__", esc(sources))
+    (out_dir / "index.html").write_text(html, encoding="utf-8")
     (out_dir / "jobs.json").write_text(json.dumps(jobs, indent=1, ensure_ascii=False), encoding="utf-8")
     (out_dir / ".nojekyll").write_text("", encoding="utf-8")
     return len(jobs)
@@ -1098,7 +1154,7 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
     defaults = cfg.get("defaults", {})
     if args.build_site:
         save_state(state_path, state)
-        print(f"Built docs/index.html with {build_site(state, ROOT / 'docs')} jobs.")
+        print(f"Built docs/index.html with {build_site(state, ROOT / 'docs', cfg)} jobs.")
         return 0
     fetch = fetch or Fetcher(delay=defaults.get("delay_seconds", 1.0), cache=state["http_cache"],
                              ssl_fallback=defaults.get("ssl_fallback", True))
@@ -1181,7 +1237,7 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
     if not batches:
         save_state(state_path, state)
     if batches or not (ROOT / "docs" / "index.html").exists():
-        build_site(state, ROOT / "docs")
+        build_site(state, ROOT / "docs", cfg)
     print(f"E-mailed {len(new_jobs)} new jobs in {len(batches)} message(s); run took {time.monotonic() - started:.0f}s.")
     return 0
 
