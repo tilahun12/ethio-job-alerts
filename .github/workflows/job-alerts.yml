@@ -1,4 +1,4 @@
-name: Ethiopia IT job alerts
+name: Ethiopia IT job alerts   # v3: vacancy-page discovery, noise filters
 
 on:
   schedule:

@@ -90,6 +90,7 @@ class Job:
     positions: str = ""
     score: float = 0.0
     also_on: list = field(default_factory=list)
+    listed: bool = False              # found on a followed vacancy-listing page
 
     @property
     def key(self) -> str:
@@ -337,8 +338,23 @@ def apply_fields(job: Job, text: str) -> None:
 # --------------------------------------------------------------------------- #
 # Filtering
 # --------------------------------------------------------------------------- #
+DEFAULT_SKIP_URL = (r"(/(?:category|categories|job-category|companies|company|resumes?|tags?|events?|gallery|videos?|"
+                    r"downloads?|about|contact|login|register|cpd|staff|people|profile)(?:/|$|\.php)|google\.[a-z.]+/search|"
+                    r"__trashed|/s/|\.(?:jpe?g|png|gif|css|js|zip)(?:\?|$))")
+DEFAULT_GENERIC = ("vacancies vacancy announcement announcements job jobs career careers opportunities opportunity news events "
+                   "event gallery videos video photos downloads download cpd program programs programme home about contact us page "
+                   "more view all it and telecommunication telecom tech technology ict in ethiopia ethiopian for of the browse category "
+                   "categories latest new current open list listing apply now click here read positions position recruitment hiring "
+                   "join work with our team a an").split()
+DEFAULT_EVIDENCE = r"vacanc|recruit|hiring|apply|deadline|position|announcement|career|job|ቅጥር|ክፍት"
+LISTING_RE = re.compile(r"(?i)(vacanc|career|recruit|job|announcement|hiring)")
+
+
 class Matcher:
     def __init__(self, cfg: dict):
+        self.skip_url = re.compile(cfg.get("skip_url_pattern", DEFAULT_SKIP_URL), re.I)
+        self.generic = {w.lower() for w in cfg.get("generic_words", DEFAULT_GENERIC)}
+        self.evidence = re.compile(cfg.get("vacancy_evidence", DEFAULT_EVIDENCE), re.I)
         kw = cfg.get("keywords", [])
         self.keywords = re.compile(r"(?i)(?<![a-z])(?:" + "|".join(kw) + r")(?![a-z])") if kw else None
         cs = cfg.get("case_sensitive_keywords", [])
@@ -354,7 +370,14 @@ class Matcher:
     def is_it(self, text: str) -> bool:
         return bool((self.keywords and self.keywords.search(text)) or (self.cs and self.cs.search(text)))
 
+    def is_generic(self, title: str) -> bool:
+        """Menu/category titles such as 'Vacancies', 'IT and Telecommunication', 'Downloads'."""
+        toks = re.findall(r"[^\W_]+", title.lower())
+        return bool(toks) and all(t in self.generic or t.isdigit() for t in toks)
+
     def accept(self, job: Job, src: dict) -> bool:
+        if self.skip_url.search(job.url) or self.is_generic(job.title):
+            return False
         all_jobs = bool(src.get("all_jobs"))          # university/college mode: every kind of vacancy
         text = job.title if src.get("match_in") == "title" else f"{job.title} {job.snippet}"
         if not all_jobs and not self.is_it(text):
@@ -362,7 +385,10 @@ class Matcher:
         if self.exclude and self.exclude.search(job.title):
             return False
         if all_jobs:
-            if self.academic_words and not self.academic_words.search(f"{job.title} {job.snippet}"):
+            if self.academic_words and not self.academic_words.search(job.title):
+                return False
+            # must look like a vacancy: evidence in text/URL, or it came from a vacancy listing page
+            if not (job.listed or self.evidence.search(f"{job.title} {job.snippet} {job.url}")):
                 return False
         elif src.get("require_job_word") and self.job_words and not self.job_words.search(f"{job.title} {job.snippet}"):
             return False
@@ -537,8 +563,10 @@ def expand_urls(src: dict, defaults: dict) -> list[str]:
 
 
 def scrape_source(src: dict, fetch: Callable[[str], str], defaults: dict,
-                  mem: Optional[dict] = None) -> tuple[list[Job], bool, list[str], int]:
+                  mem: Optional[dict] = None, matcher: Optional["Matcher"] = None
+                  ) -> tuple[list[Job], bool, list[str], int]:
     """Returns (raw_items, reachable, errors, unchanged_pages)."""
+    matcher = matcher or Matcher({})
     name, kind = src["name"], src.get("type", "auto")
     mem = mem if mem is not None else {}
     now = now_utc()
@@ -583,9 +611,29 @@ def scrape_source(src: dict, fetch: Callable[[str], str], defaults: dict,
         for u in urls:
             run(u, lambda h, u=u: parse_html_links(h, u, name))
 
+    # follow generic "Vacancies" / "Announcements" links on university pages to read the real listings
+    if kind != "telegram" and src.get("follow_listings", bool(src.get("all_jobs"))):
+        host = urlparse(urls[0]).netloc.removeprefix("www.")
+        done = {normalize_url(u) for u in urls}
+        cands = []
+        for j in list(items):
+            if (normalize_url(j.url) not in done and urlparse(j.url).netloc.removeprefix("www.") == host
+                    and LISTING_RE.search(urlparse(j.url).path) and matcher.is_generic(j.title)
+                    and not matcher.skip_url.search(j.url)):
+                done.add(normalize_url(j.url))
+                cands.append(j.url)
+        for u in cands[:int(src.get("max_listing_pages", 3))]:
+            start = len(items)
+            run(u, lambda h, u=u: parse_html_links(h, u, name))
+            for x in items[start:]:
+                x.listed = True
+
     uniq: dict[str, Job] = {}
     for j in items:
-        uniq.setdefault(j.key, j)
+        if j.key in uniq:
+            uniq[j.key].listed = uniq[j.key].listed or j.listed
+        else:
+            uniq[j.key] = j
     return list(uniq.values()), state["reachable"], errors, state["unchanged"]
 
 
@@ -601,7 +649,7 @@ def collect(cfg: dict, fetch: Callable[[str], str], state: Optional[dict] = None
         mem = health.setdefault(src["name"], {})
         if should_skip(mem, now):
             return src, [], False, ["skipped: dead for 7+ days, retried once a day"], 0, True
-        return (src, *scrape_source(src, fetch, defaults, mem), False)
+        return (src, *scrape_source(src, fetch, defaults, mem, matcher), False)
 
     with ThreadPoolExecutor(max_workers=int(defaults.get("workers", 8))) as ex:
         results = list(ex.map(work, sources))

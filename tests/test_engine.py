@@ -29,10 +29,15 @@ class MatcherTests(unittest.TestCase):
                   "Instructor (MSc in Software Engineering)", "የኮምፒውተር መምህር", "Cyber Security Specialist"]:
             self.assertTrue(M.accept(J(t), {}), t)
 
+    def test_accepts_wordier_it_titles(self):
+        for t in ["Senior Network & Infrastructure Engineer", "ERP Support & Training Specialist",
+                  "Manager, Enterprise Solutions and Applications", "Systems and Database Administrator"]:
+            self.assertTrue(M.accept(J(t), {}), t)
+
     def test_rejects_non_it_and_noise(self):
         for t in ["Junior Accountant", "Network of Associations of HIV Positives", "Driver / Mechanic",
                   "HR Manager", "Tender for supply of computers", "Scholarship in computer science",
-                  "Lecturer - Architecture"]:
+                  "Lecturer - Architecture", "Security Officer", "Sales Engineer", "Marketing Manager"]:
             self.assertFalse(M.accept(J(t), {}), t)
 
     def test_old_posts_dropped(self):
@@ -321,6 +326,35 @@ class SmartTests(unittest.TestCase):
         je.mark_seen([a], {"seen": {}, "recent": state["recent"]})
         b = je.Job("Software Engineer at Acme", "https://b.et/77", "B", "Acme PLC hires a Software Engineer with 3 years experience in Python Addis Ababa")
         self.assertTrue(je.seen_recently(b, state))
+
+
+class NoiseFilterTests(unittest.TestCase):
+    def test_menu_category_and_profile_pages_rejected(self):
+        for title, url in [("Vacancies", "https://u.et/vacancies"), ("IT and Telecommunication", "https://b.et/it-jobs/"),
+                           ("Gallery Videos Job Vacancies Downloads CPD Program", "https://u.et/x"),
+                           ("IT/Telecom", "https://b.et/job-category/it-telecom/"),
+                           ("CodeBlue Computer Services, PLC", "https://b.et/companies/codeblue/"),
+                           ("Computer science graduate with 3 years experience", "https://b.et/resumes/cs-grad/"),
+                           ("IT Officer", "https://www.google.com/search?q=https://b.et/jobs/it-officer")]:
+            self.assertFalse(M.accept(je.Job(title, url, "s"), {}), title)
+        self.assertTrue(M.accept(je.Job("IT Officer", "https://b.et/jobs/it-officer", "s"), {}))
+
+    def test_university_needs_vacancy_evidence_unless_listed(self):
+        src = {"all_jobs": True}
+        staff = je.Job("Director, for Academic Affairs", "https://u.et/director-for-academic-affairs/", "U")
+        self.assertFalse(M.accept(staff, src))
+        staff.listed = True
+        self.assertTrue(M.accept(staff, src))
+        self.assertFalse(M.accept(je.Job("4th Professors Talk", "https://u.et/events/talk", "U"), src))
+
+    def test_follows_vacancy_listing_page_from_homepage(self):
+        home = "<a href='/en/vacancies'>Vacancies</a> <a href='/about'>About the university here</a>"
+        listing = ("<ul><li><a href='/en/vacancies/1'>Lecturer in Economics</a></li>"
+                   "<li><a href='/en/vacancies/2'>Senior Accountant</a></li></ul>")
+        cfg = {**CFG, "sources": [{"name": "U", "all_jobs": True, "urls": ["https://u.et/"]}]}
+        jobs, report = je.collect(cfg, fake_fetch_factory({"https://u.et/en/vacancies": listing, "https://u.et/": home}))
+        self.assertEqual(sorted(j.title for j in jobs), ["Lecturer in Economics", "Senior Accountant"])
+        self.assertTrue(all(j.listed for j in jobs))
 
 
 class SenderTests(unittest.TestCase):
