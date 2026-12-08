@@ -33,9 +33,9 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python job_engine.py
-      - name: Save state (jobs already reported)
+      - name: Save state and job page
         run: |
           git config user.name "job-alert-bot"
           git config user.email "job-alert-bot@users.noreply.github.com"
-          git add state/seen.json
+          git add state/seen.json docs
           git diff --staged --quiet || (git commit -m "Update seen jobs" && git push)

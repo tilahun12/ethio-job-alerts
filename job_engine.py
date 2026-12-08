@@ -802,6 +802,8 @@ def save_state(path: Path, state: dict) -> None:
     rc = (now_utc() - timedelta(days=21)).isoformat()
     state["recent"] = [r for r in state["recent"] if r["d"] >= rc][-3000:]
     state["http_cache"] = dict(list(state["http_cache"].items())[-1500:])
+    ac = (now_utc() - timedelta(days=90)).isoformat()
+    state["archive"] = [r for r in state.get("archive", []) if r.get("sent", ac) >= ac][-800:]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(state, indent=1, ensure_ascii=False, sort_keys=True), encoding="utf-8")
 
@@ -820,6 +822,105 @@ def mark_seen(jobs: list[Job], state: dict) -> None:
 def seen_recently(job: Job, state: dict, threshold: float = 0.75) -> bool:
     t = _tokens(job)
     return any(_jaccard(t, set(r["t"].split())) >= threshold for r in state["recent"])
+
+
+# --------------------------------------------------------------------------- #
+# Public job page (docs/index.html) built from the archive of e-mailed jobs
+# --------------------------------------------------------------------------- #
+def archive_entry(j: Job, sent: str) -> dict:
+    return {"title": j.title, "url": j.url, "source": j.source, "snippet": j.snippet[:300],
+            "date": j.date.isoformat() if j.date else None, "it": j.it,
+            "deadline": j.deadline.isoformat() if j.deadline else None, "location": j.location,
+            "qualification": j.qualification, "positions": j.positions, "score": j.score,
+            "also_on": j.also_on, "sent": sent}
+
+
+def backfill_archive(state: dict, cfg: dict) -> list[dict]:
+    """First build: turn earlier 'seen' entries (title + link only) into archive entries,
+    dropping menu/category junk with the current filters."""
+    m = Matcher(cfg)
+    out = []
+    for v in state["seen"].values():
+        host = urlparse(v["url"]).netloc.removeprefix("www.")
+        j = Job(v["title"], v["url"], host)
+        if "t.me" in v["url"] or m.accept(j, {"all_jobs": host.endswith(".edu.et")}):
+            j.it = m.is_it(j.title)
+            out.append(archive_entry(j, v.get("first_seen", now_utc().isoformat())))
+    return out
+
+
+PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Ethiopia Job Alerts</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6b7c;--line:#dde2e8;--accent:#1a73e8}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--mute:#9aa7b6;--line:#2b3441;--accent:#6ea8fe}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 16px 8px;max-width:900px;margin:auto}h1{margin:0 0 4px;font-size:22px}
+.sub{color:var(--mute);font-size:13px}
+.bar{max-width:900px;margin:8px auto;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search],select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+input[type=search]{flex:1 1 220px}label{font-size:13px;color:var(--mute);display:flex;gap:4px;align-items:center}
+main{max-width:900px;margin:auto;padding:8px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.card a.t{font-weight:600;color:var(--accent);text-decoration:none;font-size:16px}.card a.t:hover{text-decoration:underline}
+.meta{color:var(--mute);font-size:12.5px;margin-top:4px}.det{font-size:13.5px;margin-top:6px}
+.b{display:inline-block;border-radius:4px;padding:1px 7px;font-size:11px;margin-right:6px;color:#fff;background:#6b7a8c}
+.b.it{background:#1a73e8}.b.soon{background:#d93025}.b.exp{background:#999}
+#count{max-width:900px;margin:0 auto;padding:0 16px;color:var(--mute);font-size:13px}
+</style></head><body>
+<header><h1>Ethiopia Job Alerts</h1><div class="sub" id="upd"></div></header>
+<div class="bar"><input type="search" id="q" placeholder="Search title, university, location...">
+<select id="src"><option value="">All sources</option></select>
+<select id="sort"><option value="new">Newest first</option><option value="score">Best match</option><option value="deadline">Closing soonest</option></select>
+<label><input type="checkbox" id="it"> IT only</label><label><input type="checkbox" id="exp"> show expired</label></div>
+<div id="count"></div><main id="list"></main>
+<script>
+const JOBS = __DATA__;
+const $ = id => document.getElementById(id);
+const today = new Date(); today.setHours(0,0,0,0);
+const left = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
+const srcs = [...new Set(JOBS.map(j => j.source))].sort();
+srcs.forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; $("src").appendChild(o); });
+$("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+function render() {
+  const q = $("q").value.toLowerCase().trim(), it = $("it").checked, ex = $("exp").checked, sr = $("src").value, so = $("sort").value;
+  let rows = JOBS.filter(j => {
+    const dl = left(j.deadline);
+    if (it && !j.it) return false; if (sr && j.source !== sr) return false; if (!ex && dl !== null && dl < 0) return false;
+    return !q || [j.title, j.snippet, j.location, j.qualification, j.source].join(" ").toLowerCase().includes(q);
+  });
+  rows.sort((a, b) => so === "score" ? (b.score - a.score) || (b.sent > a.sent ? 1 : -1)
+    : so === "deadline" ? ((left(a.deadline) ?? 9999) - (left(b.deadline) ?? 9999))
+    : (b.sent > a.sent ? 1 : -1));
+  $("count").textContent = rows.length + " job" + (rows.length === 1 ? "" : "s");
+  const list = $("list"); list.replaceChildren();
+  rows.forEach(j => {
+    const c = el("div", "card"), a = el("a", "t", j.title); a.href = j.url; a.target = "_blank"; a.rel = "noopener";
+    c.appendChild(a);
+    const m = el("div", "meta"); if (j.it) m.appendChild(el("span", "b it", "IT"));
+    const dl = left(j.deadline);
+    if (dl !== null) m.appendChild(el("span", "b " + (dl < 0 ? "exp" : dl <= 7 ? "soon" : ""), dl < 0 ? "closed" : dl === 0 ? "closes today" : dl + " days left"));
+    m.appendChild(document.createTextNode(j.source + (j.sent ? " - added " + j.sent.slice(0, 10) : ""))); c.appendChild(m);
+    const bits = [j.deadline && "Deadline " + j.deadline, j.location && "Location: " + j.location, j.positions && "Positions: " + j.positions,
+      j.qualification && "Qualification: " + j.qualification, j.also_on.length && "Also on: " + j.also_on.join(", ")].filter(Boolean);
+    if (bits.length) c.appendChild(el("div", "det", bits.join(" | ")));
+    else if (j.snippet) c.appendChild(el("div", "det", j.snippet.slice(0, 220)));
+    list.appendChild(c);
+  });
+}
+["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); render();
+</script></body></html>"""
+
+
+def build_site(state: dict, out_dir: Path) -> int:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    jobs = sorted(state.get("archive", []), key=lambda r: r.get("sent", ""), reverse=True)
+    blob = json.dumps(jobs, ensure_ascii=False).replace("</", "<\\/")
+    (out_dir / "index.html").write_text(PAGE.replace("__DATA__", blob), encoding="utf-8")
+    (out_dir / "jobs.json").write_text(json.dumps(jobs, indent=1, ensure_ascii=False), encoding="utf-8")
+    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    return len(jobs)
 
 
 # --------------------------------------------------------------------------- #
@@ -954,6 +1055,7 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
     ap.add_argument("--test-email", action="store_true")
     ap.add_argument("--baseline", action="store_true")
     ap.add_argument("--no-details", action="store_true", help="skip opening each job page")
+    ap.add_argument("--build-site", action="store_true", help="rebuild docs/index.html from saved state and exit")
     args = ap.parse_args(argv)
 
     cfg = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
@@ -966,7 +1068,13 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
 
     state_path = Path(args.state)
     state = load_state(state_path)
+    if "archive" not in state:
+        state["archive"] = backfill_archive(state, cfg)
     defaults = cfg.get("defaults", {})
+    if args.build_site:
+        save_state(state_path, state)
+        print(f"Built docs/index.html with {build_site(state, ROOT / 'docs')} jobs.")
+        return 0
     fetch = fetch or Fetcher(delay=defaults.get("delay_seconds", 1.0), cache=state["http_cache"])
     started = time.monotonic()
     jobs, report = collect(cfg, fetch, state)
@@ -1032,12 +1140,16 @@ def main(argv=None, fetch: Optional[Callable[[str], str]] = None) -> int:
             subject += f" [part {n}/{len(batches)}]"
         send_email(subject, html, text, to_addr)        # raises on failure -> rest stays pending
         mark_seen(batch, state)
+        stamp = now_utc().isoformat()
+        state["archive"] += [archive_entry(j, stamp) for j in batch]
         sent = {j.key for j in batch}
         state["pending"] = [d for d in state["pending"] if normalize_url(d["url"]) not in sent]
         save_state(state_path, state)
         time.sleep(2)
     if not batches:
         save_state(state_path, state)
+    if batches or not (ROOT / "docs" / "index.html").exists():
+        build_site(state, ROOT / "docs")
     print(f"E-mailed {len(new_jobs)} new jobs in {len(batches)} message(s); run took {time.monotonic() - started:.0f}s.")
     return 0
 

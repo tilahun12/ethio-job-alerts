@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Ethiopia Job Alerts</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mute:#5d6b7c;--line:#dde2e8;--accent:#1a73e8}
+@media(prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1a2029;--ink:#e6eaf0;--mute:#9aa7b6;--line:#2b3441;--accent:#6ea8fe}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.45 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{padding:20px 16px 8px;max-width:900px;margin:auto}h1{margin:0 0 4px;font-size:22px}
+.sub{color:var(--mute);font-size:13px}
+.bar{max-width:900px;margin:8px auto;padding:0 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search],select{padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit}
+input[type=search]{flex:1 1 220px}label{font-size:13px;color:var(--mute);display:flex;gap:4px;align-items:center}
+main{max-width:900px;margin:auto;padding:8px 16px 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.card a.t{font-weight:600;color:var(--accent);text-decoration:none;font-size:16px}.card a.t:hover{text-decoration:underline}
+.meta{color:var(--mute);font-size:12.5px;margin-top:4px}.det{font-size:13.5px;margin-top:6px}
+.b{display:inline-block;border-radius:4px;padding:1px 7px;font-size:11px;margin-right:6px;color:#fff;background:#6b7a8c}
+.b.it{background:#1a73e8}.b.soon{background:#d93025}.b.exp{background:#999}
+#count{max-width:900px;margin:0 auto;padding:0 16px;color:var(--mute);font-size:13px}
+</style></head><body>
+<header><h1>Ethiopia Job Alerts</h1><div class="sub" id="upd"></div></header>
+<div class="bar"><input type="search" id="q" placeholder="Search title, university, location...">
+<select id="src"><option value="">All sources</option></select>
+<select id="sort"><option value="new">Newest first</option><option value="score">Best match</option><option value="deadline">Closing soonest</option></select>
+<label><input type="checkbox" id="it"> IT only</label><label><input type="checkbox" id="exp"> show expired</label></div>
+<div id="count"></div><main id="list"></main>
+<script>
+const JOBS = [{"title": "Vacancy.pdf", "url": "https://www.amu.edu.et/en/vacancies?download=143:vacancy", "source": "amu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "vacancy announcement.pdf", "url": "https://www.amu.edu.et/en/vacancies?download=2:vacancy-advertisement-to-project-management-position-for-the-runress-project", "source": "amu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "Call for PhD positions Project.pdf", "url": "https://www.amu.edu.et/en/vacancies?download=274:call-for-phd-positions-project", "source": "amu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "Research_Vacancy-1.pdf", "url": "https://www.amu.edu.et/en/vacancies?download=312:research-vacancy-1", "source": "amu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "Vacancy Post_Research Excutive Director Position_2026.pdf", "url": "https://www.amu.edu.et/en/vacancies?download=330:vacancy-post-research-excutive-director-position-2026", "source": "amu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "Detail of Vacancy Announcement", "url": "https://www.astu.edu.et/images/Vacancy_link/Vacancies/2019_Staff_Recuritment_plan.xlsx", "source": "astu.edu.et", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-08T00:03:11.629561+00:00"}, {"title": "ERP Support & Training Specialist", "url": "https://justjobset.com/jobs/erp-support-training-specialist/", "source": "justjobset.com", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "Help Desk Engineer", "url": "https://justjobset.com/jobs/help-desk-engineer/", "source": "justjobset.com", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "IT Officer", "url": "https://justjobset.com/jobs/it-officer-61/", "source": "justjobset.com", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "Manager, Enterprise Solutions and Applications", "url": "https://justjobset.com/jobs/manager-enterprise-solutions-applications/", "source": "justjobset.com", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "Senior Network & Infrastructure Engineer", "url": "https://justjobset.com/jobs/senior-network-infrastructure-engineer/", "source": "justjobset.com", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "★[60 Positions]ABH Partners PLC Job Vacancy ♦️ Deadline: December 15, 2026 ABH partners would like to invite applicants ", "url": "https://t.me/AllInOneEthioJobs/3902", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "★ ጎህ ቤቶች ባንክ አዲስ የስራ ማስታወቂያ ♦️ Deadline: December 11, 2026 Goh Betoch Bank S.C is looking for fresh and qualified applic", "url": "https://t.me/AllInOneEthioJobs/3907", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "Bilal Microfinance -Vacancy Announcement Bilal Microfinance would like to invites competent and interested candidates fo", "url": "https://t.me/Ethiojob1Vacancy/45627", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "📢 18 UNHCR Job Vacancies in Ethiopia | 04 Dec 2026 The United Nations High Commissioner for Refugees (UNHCR) has announc", "url": "https://t.me/etcareersjobs/3630", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "📢 Goh Betoch Bank S.C – 6 Job Vacancies | 2026 Goh Betoch Bank S.C invites qualified applicants for six positions in ban", "url": "https://t.me/etcareersjobs/3642", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "IT Officer at Ethiopian Nurses Association (ENA) Categories: #IT #ComputerScience #SoftwareEngineering #NaturalSciences ", "url": "https://t.me/ethiojobsofficial/18090", "source": "t.me", "snippet": "", "date": null, "it": true, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "WASH Construction Engineer at Water For Good Categories: #SocialSciences #CommunityService #NaturalSciences #Engineering", "url": "https://t.me/ethiojobsofficial/18097", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}, {"title": "Senior Accountant at Legacy Engineering Materials Categories: #Accounting #Finance Location: Addis Ababa Deadline: Jan 0", "url": "https://t.me/ethiojobsofficial/18105", "source": "t.me", "snippet": "", "date": null, "it": false, "deadline": null, "location": "", "qualification": "", "positions": "", "score": 0.0, "also_on": [], "sent": "2026-12-07T23:59:35.545052+00:00"}];
+const $ = id => document.getElementById(id);
+const today = new Date(); today.setHours(0,0,0,0);
+const left = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 86400000) : null;
+const srcs = [...new Set(JOBS.map(j => j.source))].sort();
+srcs.forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; $("src").appendChild(o); });
+$("upd").textContent = JOBS.length ? "Last job added " + JOBS.reduce((m, j) => j.sent > m ? j.sent : m, "").slice(0, 10) + " - updated automatically every few hours" : "No jobs yet - the first results appear after the next run";
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+function render() {
+  const q = $("q").value.toLowerCase().trim(), it = $("it").checked, ex = $("exp").checked, sr = $("src").value, so = $("sort").value;
+  let rows = JOBS.filter(j => {
+    const dl = left(j.deadline);
+    if (it && !j.it) return false; if (sr && j.source !== sr) return false; if (!ex && dl !== null && dl < 0) return false;
+    return !q || [j.title, j.snippet, j.location, j.qualification, j.source].join(" ").toLowerCase().includes(q);
+  });
+  rows.sort((a, b) => so === "score" ? (b.score - a.score) || (b.sent > a.sent ? 1 : -1)
+    : so === "deadline" ? ((left(a.deadline) ?? 9999) - (left(b.deadline) ?? 9999))
+    : (b.sent > a.sent ? 1 : -1));
+  $("count").textContent = rows.length + " job" + (rows.length === 1 ? "" : "s");
+  const list = $("list"); list.replaceChildren();
+  rows.forEach(j => {
+    const c = el("div", "card"), a = el("a", "t", j.title); a.href = j.url; a.target = "_blank"; a.rel = "noopener";
+    c.appendChild(a);
+    const m = el("div", "meta"); if (j.it) m.appendChild(el("span", "b it", "IT"));
+    const dl = left(j.deadline);
+    if (dl !== null) m.appendChild(el("span", "b " + (dl < 0 ? "exp" : dl <= 7 ? "soon" : ""), dl < 0 ? "closed" : dl === 0 ? "closes today" : dl + " days left"));
+    m.appendChild(document.createTextNode(j.source + (j.sent ? " - added " + j.sent.slice(0, 10) : ""))); c.appendChild(m);
+    const bits = [j.deadline && "Deadline " + j.deadline, j.location && "Location: " + j.location, j.positions && "Positions: " + j.positions,
+      j.qualification && "Qualification: " + j.qualification, j.also_on.length && "Also on: " + j.also_on.join(", ")].filter(Boolean);
+    if (bits.length) c.appendChild(el("div", "det", bits.join(" | ")));
+    else if (j.snippet) c.appendChild(el("div", "det", j.snippet.slice(0, 220)));
+    list.appendChild(c);
+  });
+}
+["q", "src", "sort", "it", "exp"].forEach(i => $(i).addEventListener("input", render)); render();
+</script></body></html>

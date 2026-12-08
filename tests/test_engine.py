@@ -391,6 +391,36 @@ class SecondRoundNoiseTests(unittest.TestCase):
         self.assertIsNotNone(job.deadline)
 
 
+class SiteTests(unittest.TestCase):
+    def test_build_site_writes_page_and_escapes_script_tags(self):
+        entry = je.archive_entry(je.Job("</script><b>x</b> Software Engineer", "https://x.et/1", "S", it=True), NOW.isoformat())
+        with tempfile.TemporaryDirectory() as d:
+            n = je.build_site({"archive": [entry]}, Path(d))
+            html = (Path(d) / "index.html").read_text(encoding="utf-8")
+            self.assertEqual(n, 1)
+            self.assertEqual(html.count("</script>"), 1)             # only the real closing tag
+            self.assertIn("https://x.et/1", html)
+            self.assertEqual(json.loads((Path(d) / "jobs.json").read_text(encoding="utf-8"))[0]["url"], "https://x.et/1")
+
+    def test_backfill_drops_junk_keeps_jobs(self):
+        seen = {"a": {"title": "IT Officer", "url": "https://b.et/jobs/it-officer", "first_seen": "2026-12-01T00:00:00+00:00"},
+                "b": {"title": "IT and Telecommunication", "url": "https://b.et/it-jobs/", "first_seen": "2026-12-01T00:00:00+00:00"}}
+        out = je.backfill_archive({"seen": seen}, CFG)
+        self.assertEqual([r["title"] for r in out], ["IT Officer"])
+
+    def test_sent_jobs_land_in_archive_and_site(self):
+        with tempfile.TemporaryDirectory() as d:
+            st = str(Path(d) / "seen.json")
+            with mock.patch.object(je, "ROOT", Path(d)):
+                cfgfile = Path(d) / "c.yaml"
+                cfgfile.write_text(yaml.safe_dump(PipelineTests.cfg), encoding="utf-8")
+                with mock.patch.object(je, "send_email"):
+                    je.main(["--config", str(cfgfile), "--state", st], fetch=fake_fetch_factory(PipelineTests.pages))
+                state = json.loads(Path(st).read_text(encoding="utf-8"))
+                self.assertGreaterEqual(len(state["archive"]), 1)
+                self.assertTrue((Path(d) / "docs" / "index.html").exists())
+
+
 class SenderTests(unittest.TestCase):
     def test_web3forms_used_first_when_key_set(self):
         ok = mock.Mock(status_code=200, text="")
