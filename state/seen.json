@@ -1866,13 +1866,77 @@
    "title": "Software Developer & IT Expert at Central Ethiopia Design And Construction Supervision Enterprise CEDCESE Categories: #IT #ComputerScience #",
    "url": "https://t.me/ethiojobsofficial/18981",
    "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2026-12-24T09:35:28+00:00",
+   "deadline": "2027-01-24",
+   "it": true,
+   "location": "Ethiopia",
+   "positions": "",
+   "qualification": "",
+   "score": 9.0,
+   "sent": "2026-12-24T10:32:38.792428+00:00",
+   "snippet": "Software Solution Architect at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Location: Ethiopia Deadline: Jan 24, 2027 Career Level: Mid Level(3-5 years) Number of people required: 4 Requirements: • Education and Major requirements • Bachelor degree or above,",
+   "source": "Telegram - Ethiojobs",
+   "title": "Software Solution Architect at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Location: Ethiopia Dea",
+   "url": "https://t.me/ethiojobsofficial/19007",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2026-12-24T08:59:46+00:00",
+   "deadline": "2027-01-24",
+   "it": true,
+   "location": "Ethiopia",
+   "positions": "",
+   "qualification": "",
+   "score": 9.0,
+   "sent": "2026-12-24T10:32:38.792428+00:00",
+   "snippet": "Solution Architect SA at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Location: Ethiopia Deadline: Jan 24, 2027 Career Level: Senior(5-8 years) Experience Level: 5-8 years Number of people required: 4 Requirements: • Service skill requirements • 1. Be able t",
+   "source": "Telegram - Ethiojobs",
+   "title": "Solution Architect SA at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Location: Ethiopia Deadline:",
+   "url": "https://t.me/ethiojobsofficial/19006",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": null,
+   "deadline": "2027-01-24",
+   "it": true,
+   "location": "",
+   "positions": "",
+   "qualification": "",
+   "score": 8.0,
+   "sent": "2026-12-24T10:32:38.792428+00:00",
+   "snippet": "Software Solution Architect Software Solution Architect Ethiopia View all open positions Software Solution Architect IT, Computer Science and Software Engineering View all open positions Apply Now Save Share Location Type : Office Deadline : January 24th, 2027 Career Level : Mid Level(3-5 years) Emp",
+   "source": "Ethiojobs",
+   "title": "Software Solution Architect IT, Computer Science... an hour ago by Huawei Technologies E...",
+   "url": "https://www.ethiojobs.net/job/HJBl9vjdCb-software-solution-architect",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2026-12-24T08:01:08+00:00",
+   "deadline": "2027-01-24",
+   "it": true,
+   "location": "Addis Ababa, Ethiopia",
+   "positions": "",
+   "qualification": "",
+   "score": 7.0,
+   "sent": "2026-12-24T10:32:38.792428+00:00",
+   "snippet": "Telecom Engineer- On Behalf of Our client at Talent Search - Ethiojobs Categories: #Engineering Location: Addis Ababa, Ethiopia Deadline: Jan 24, 2027 Career Level: Mid Level(3-5 years) Experience Level: 5-8 years Number of people required: 1 Requirements: • Educational QualificationBachelor's Degre",
+   "source": "Telegram - Ethiojobs",
+   "title": "Telecom Engineer- On Behalf of Our client at Talent Search - Ethiojobs Categories: #Engineering Location: Addis Ababa, Ethiopia Deadline: Ja",
+   "url": "https://t.me/ethiojobsofficial/19002",
+   "warn": ""
   }
  ],
  "health": {
   "Adama Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1886,8 +1950,8 @@
   },
   "Addis Ababa Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 3,
@@ -1901,7 +1965,7 @@
   },
   "Addis Ababa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1916,7 +1980,7 @@
   "Admas University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-23T10:15:28.667114+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1929,11 +1993,9 @@
    }
   },
   "Ambo University": {
-   "fail_since": "2026-12-11T10:55:59.357927+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-10T18:34:28.902568+00:00",
-   "last_ok": "2026-12-10T18:34:28.902568+00:00",
-   "next_retry": "2026-12-24T08:15:28.667114+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1946,9 +2008,11 @@
    }
   },
   "American College of Technology": {
+   "fail_since": "2026-12-24T10:31:54.934012+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-24T01:30:33.794124+00:00",
    "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "next_retry": "2026-12-25T08:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1962,8 +2026,8 @@
   },
   "Arba Minch University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -1977,8 +2041,8 @@
   },
   "Assosa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -1990,8 +2054,8 @@
   },
   "Bahir Dar University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2005,8 +2069,8 @@
   },
   "Bule Hora University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2018,8 +2082,8 @@
   },
   "Debre Berhan University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2033,8 +2097,8 @@
   },
   "Debre Markos University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2048,7 +2112,7 @@
   },
   "Debre Tabor University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2060,8 +2124,8 @@
   },
   "Dilla University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 4,
@@ -2074,8 +2138,8 @@
   },
   "Dire Dawa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2087,8 +2151,8 @@
   },
   "Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2102,8 +2166,8 @@
   },
   "Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2117,8 +2181,8 @@
   },
   "Ethiopian Airlines careers (incl. Aviation University)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2133,7 +2197,7 @@
   "Ethiopian Civil Service University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "next_retry": "2026-12-24T08:15:28.667114+00:00",
+   "next_retry": "2026-12-25T08:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2147,8 +2211,8 @@
   },
   "Ethiopian Reporter Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2161,8 +2225,8 @@
   },
   "GeezJobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2176,8 +2240,8 @@
   },
   "Haramaya University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2189,8 +2253,8 @@
   },
   "Hawassa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2204,8 +2268,8 @@
   },
   "HiLCoE School of Computer Science": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2219,7 +2283,7 @@
   "Hope Enterprise University College": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2233,8 +2297,8 @@
   },
   "Jigjiga University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2248,8 +2312,8 @@
   },
   "Jimma University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2261,8 +2325,8 @@
   },
   "JustJobSet": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2274,22 +2338,20 @@
   },
   "Madda Walabu University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
-     "fails": 3,
-     "skip_until": "2026-12-24T01:48:36.455157+00:00"
+     "fails": 0
     },
     "wp": {
-     "fails": 3,
-     "skip_until": "2026-12-24T01:48:36.455157+00:00"
+     "fails": 0
     }
    }
   },
   "Mekelle University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-20T19:22:27.996763+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2303,8 +2365,8 @@
   },
   "Mizan-Tepi University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2318,8 +2380,8 @@
   },
   "St. Mary's University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2331,33 +2393,33 @@
   },
   "Telegram - All In One Ethio Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00"
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00"
   },
   "Telegram - Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00"
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00"
   },
   "Telegram - Ethiojob1vacancy": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00"
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00"
   },
   "Telegram - Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00"
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00"
   },
   "Telegram - Michu Jobs (#ICT)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00"
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00"
   },
   "Unity University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "next_retry": "2026-12-24T08:15:28.667114+00:00",
+   "next_retry": "2026-12-25T08:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2371,8 +2433,8 @@
   },
   "University of Gondar": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2384,8 +2446,8 @@
   },
   "Wolaita Sodo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2399,8 +2461,8 @@
   },
   "Woldia University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2415,7 +2477,7 @@
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-12T22:19:58.870527+00:00",
    "last_ok": "2026-12-12T22:19:58.870527+00:00",
-   "next_retry": "2026-12-24T08:15:28.667114+00:00",
+   "next_retry": "2026-12-25T08:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2429,8 +2491,8 @@
   },
   "Wollo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-24T01:30:33.794124+00:00",
-   "last_ok": "2026-12-24T01:30:33.794124+00:00",
+   "last_items": "2026-12-24T10:31:54.934012+00:00",
+   "last_ok": "2026-12-24T10:31:54.934012+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2444,7 +2506,7 @@
  "http_cache": {
   "https://justjobset.com/": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 00:16:20 GMT"
+   "lm": "Thu, 24 Dec 2026 10:12:46 GMT"
   },
   "https://justjobset.com/feed/": {
    "etag": "",
@@ -2459,8 +2521,8 @@
    "lm": ""
   },
   "https://www.admasuniversity.edu.et/": {
-   "etag": "\"67aafe0f-675\"",
-   "lm": "Tue, 11 Feb 2025 07:36:47 GMT"
+   "etag": "\"6ac80f65-dc9\"",
+   "lm": "Thu, 08 Oct 2026 21:47:17 GMT"
   },
   "https://www.admasuniversity.edu.et/feed/": {
    "etag": "\"6ac80f65-dc9\"",
@@ -2472,23 +2534,23 @@
   },
   "https://www.ambou.edu.et/": {
    "etag": "",
-   "lm": "Thu, 10 Dec 2026 13:41:51 GMT"
+   "lm": "Thu, 24 Dec 2026 06:04:46 GMT"
   },
   "https://www.amu.edu.et/": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 01:30:42 GMT"
+   "lm": "Thu, 24 Dec 2026 10:32:05 GMT"
   },
   "https://www.amu.edu.et/en/vacancies": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 01:30:42 GMT"
+   "lm": "Thu, 24 Dec 2026 10:32:05 GMT"
   },
   "https://www.astu.edu.et/": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 01:30:38 GMT"
+   "lm": "Thu, 24 Dec 2026 10:32:00 GMT"
   },
   "https://www.astu.edu.et/announcement/vacancies-announcements": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 01:30:39 GMT"
+   "lm": "Thu, 24 Dec 2026 10:32:01 GMT"
   },
   "https://www.asu.edu.et/feed/": {
    "etag": "\"483adaab48aa10b4a5cd1329a25b8cc6\"",
@@ -2504,11 +2566,11 @@
   },
   "https://www.ddu.edu.et/": {
    "etag": "",
-   "lm": "Wed, 23 Dec 2026 07:16:27 GMT"
+   "lm": "Thu, 24 Dec 2026 07:41:05 GMT"
   },
   "https://www.ddu.edu.et/feed/": {
-   "etag": "\"bc2ee9715dae735477f30be2610d8211\"",
-   "lm": "Wed, 23 Dec 2026 10:15:50 GMT"
+   "etag": "",
+   "lm": "Thu, 24 Dec 2026 09:52:00 GMT"
   },
   "https://www.dtu.edu.et/": {
    "etag": "",
@@ -2528,15 +2590,15 @@
   },
   "https://www.ethiopianreporterjobs.com/": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 00:27:10 GMT"
+   "lm": "Thu, 24 Dec 2026 10:31:37 GMT"
   },
   "https://www.ethiopianreporterjobs.com/feed/": {
    "etag": "",
-   "lm": "Thu, 24 Dec 2026 00:22:21 GMT"
+   "lm": "Thu, 24 Dec 2026 10:29:49 GMT"
   },
   "https://www.haramaya.edu.et/feed/": {
-   "etag": "\"597014f29682dad5d3ea0e50914c0a82\"",
-   "lm": "Sun, 20 Dec 2026 15:03:16 GMT"
+   "etag": "\"721ce8fc74ada8d2bede949ea9f226ef\"",
+   "lm": "Thu, 24 Dec 2026 05:39:11 GMT"
   },
   "https://www.heuc.edu.et/": {
    "etag": "\"183oqbotr9hr30\"",
@@ -3216,6 +3278,22 @@
   {
    "d": "2026-12-23T19:04:05.076594+00:00",
    "t": "2027 and career categories cedcese central computerscience construction deadline design developer enterprise ethiopia expert hossana jan level location number people required requirements requirementseducation senior software softwareengineering supervision years"
+  },
+  {
+   "d": "2026-12-24T10:32:38.792308+00:00",
+   "t": "2027 above and architect bachelor career categories computerscience dea deadline degree education ethiopia huawei jan level location major mid number people plc required requirements software softwareengineering solution technologies years"
+  },
+  {
+   "d": "2026-12-24T10:32:38.792308+00:00",
+   "t": "2027 able architect career categories computerscience deadline ethiopia experience huawei jan level location number people plc required requirements senior service skill softwareengineering solution technologies years"
+  },
+  {
+   "d": "2026-12-24T10:32:38.792308+00:00",
+   "t": "2027 24th ago all and apply architect career computer deadline emp engineering ethiopia hour huawei january level location mid now office open positions save science share software solution technologies type view years"
+  },
+  {
+   "d": "2026-12-24T10:32:38.792308+00:00",
+   "t": "2027 ababa addis behalf career categories client deadline degre educational engineer engineering ethiojobs ethiopia experience jan level location mid number our people qualificationbachelor required requirements search talent telecom years"
   }
  ],
  "seen": {
@@ -3383,6 +3461,11 @@
    "first_seen": "2026-12-07T23:59:35.545052+00:00",
    "title": "IT jobs in Ethiopia Opportunities in information technology and digital careers. Browse IT jobs →",
    "url": "https://etcareers.com/s/it-jobs-in-ethiopia"
+  },
+  "https://ethiojobs.net/job/HJBl9vjdCb-software-solution-architect": {
+   "first_seen": "2026-12-24T10:32:38.792308+00:00",
+   "title": "Software Solution Architect IT, Computer Science... an hour ago by Huawei Technologies E...",
+   "url": "https://www.ethiojobs.net/job/HJBl9vjdCb-software-solution-architect"
   },
   "https://ethiojobs.net/job/LK6AZ8qOJL-dhakabora-engineering-system-coordinator-hr-officer-production-supervisor-senior-accountant-senior-import-officer-electrician-maintenance-technician": {
    "first_seen": "2026-12-10T18:35:12.036512+00:00",
@@ -3958,6 +4041,21 @@
    "first_seen": "2026-12-23T19:04:05.076594+00:00",
    "title": "Software Developer & IT Expert at Central Ethiopia Design And Construction Supervision Enterprise CEDCESE Categories: #I",
    "url": "https://t.me/ethiojobsofficial/18981"
+  },
+  "https://t.me/ethiojobsofficial/19002": {
+   "first_seen": "2026-12-24T10:32:38.792308+00:00",
+   "title": "Telecom Engineer- On Behalf of Our client at Talent Search - Ethiojobs Categories: #Engineering Location: Addis Ababa, E",
+   "url": "https://t.me/ethiojobsofficial/19002"
+  },
+  "https://t.me/ethiojobsofficial/19006": {
+   "first_seen": "2026-12-24T10:32:38.792308+00:00",
+   "title": "Solution Architect SA at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Location",
+   "url": "https://t.me/ethiojobsofficial/19006"
+  },
+  "https://t.me/ethiojobsofficial/19007": {
+   "first_seen": "2026-12-24T10:32:38.792308+00:00",
+   "title": "Software Solution Architect at Huawei Technologies Ethiopia PLC Categories: #IT #ComputerScience #SoftwareEngineering Lo",
+   "url": "https://t.me/ethiojobsofficial/19007"
   },
   "https://uog.edu.et/?page_id=52692": {
    "first_seen": "2026-12-08T00:03:11.629561+00:00",
