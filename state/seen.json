@@ -2250,13 +2250,29 @@
    "title": "Fiber Rollout Team Leader",
    "url": "https://www.geezjobs.com/job-detail/fiber-rollout-team-leader-intracom-ict-solutions",
    "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2026-12-29T07:00:51+00:00",
+   "deadline": "2027-01-07",
+   "it": true,
+   "location": "Bonga",
+   "positions": "",
+   "qualification": "",
+   "score": 9.0,
+   "sent": "2026-12-29T07:17:27.704597+00:00",
+   "snippet": "Monitoring, Evaluation and Learning (MEAL) Officer at Development Expertise Center (DEC) Categories: #IT #ComputerScience #SoftwareEngineering #SocialSciences #CommunityService Location: Bonga Deadline: Jan 07, 2027 Career Level: Mid Level(3-5 years) Number of people required: 1 Requirements: • Requ",
+   "source": "Telegram - Ethiojobs",
+   "title": "Monitoring, Evaluation and Learning (MEAL) Officer at Development Expertise Center (DEC) Categories: #IT #ComputerScience #SoftwareEngineeri",
+   "url": "https://t.me/ethiojobsofficial/19253",
+   "warn": ""
   }
  ],
  "health": {
   "Adama Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2270,8 +2286,8 @@
   },
   "Addis Ababa Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2283,7 +2299,7 @@
   },
   "Addis Ababa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2296,9 +2312,11 @@
    }
   },
   "Admas University": {
+   "fail_since": "2026-12-29T07:16:31.690549+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-28T22:34:32.974552+00:00",
    "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "next_retry": "2026-12-30T05:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2315,7 +2333,7 @@
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-28T11:41:19.828653+00:00",
    "last_ok": "2026-12-28T11:41:19.828653+00:00",
-   "next_retry": "2026-12-29T20:34:32.974552+00:00",
+   "next_retry": "2026-12-30T05:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2329,8 +2347,8 @@
   },
   "American College of Technology": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2344,8 +2362,8 @@
   },
   "Arba Minch University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2359,8 +2377,8 @@
   },
   "Assosa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2372,8 +2390,8 @@
   },
   "Bahir Dar University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2387,8 +2405,8 @@
   },
   "Bule Hora University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2400,8 +2418,8 @@
   },
   "Debre Berhan University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2415,8 +2433,8 @@
   },
   "Debre Markos University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2430,7 +2448,7 @@
   },
   "Debre Tabor University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2442,8 +2460,8 @@
   },
   "Dilla University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2456,8 +2474,8 @@
   },
   "Dire Dawa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2469,8 +2487,8 @@
   },
   "Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2484,8 +2502,8 @@
   },
   "Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2499,8 +2517,8 @@
   },
   "Ethiopian Airlines careers (incl. Aviation University)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2529,8 +2547,8 @@
   },
   "Ethiopian Reporter Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2543,8 +2561,8 @@
   },
   "GeezJobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2558,8 +2576,8 @@
   },
   "Haramaya University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2571,8 +2589,8 @@
   },
   "Hawassa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2586,8 +2604,8 @@
   },
   "HiLCoE School of Computer Science": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2601,7 +2619,7 @@
   "Hope Enterprise University College": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2615,8 +2633,8 @@
   },
   "Jigjiga University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2630,8 +2648,8 @@
   },
   "Jimma University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2643,8 +2661,8 @@
   },
   "JustJobSet": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2656,7 +2674,7 @@
   },
   "Madda Walabu University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2667,9 +2685,11 @@
    }
   },
   "Mekelle University": {
+   "fail_since": "2026-12-29T07:16:31.690549+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-20T19:22:27.996763+00:00",
    "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "next_retry": "2026-12-30T05:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2683,8 +2703,8 @@
   },
   "Mizan-Tepi University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2698,8 +2718,8 @@
   },
   "St. Mary's University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2711,28 +2731,28 @@
   },
   "Telegram - All In One Ethio Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00"
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00"
   },
   "Telegram - Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00"
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00"
   },
   "Telegram - Ethiojob1vacancy": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00"
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00"
   },
   "Telegram - Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00"
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00"
   },
   "Telegram - Michu Jobs (#ICT)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00"
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00"
   },
   "Unity University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
@@ -2751,8 +2771,8 @@
   },
   "University of Gondar": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2764,8 +2784,8 @@
   },
   "Wolaita Sodo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 5,
@@ -2779,8 +2799,8 @@
   },
   "Woldia University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2809,8 +2829,8 @@
   },
   "Wollo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2026-12-28T22:34:32.974552+00:00",
-   "last_ok": "2026-12-28T22:34:32.974552+00:00",
+   "last_items": "2026-12-29T07:16:31.690549+00:00",
+   "last_ok": "2026-12-29T07:16:31.690549+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2824,7 +2844,7 @@
  "http_cache": {
   "https://justjobset.com/": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:12:46 GMT"
+   "lm": "Tue, 29 Dec 2026 06:12:52 GMT"
   },
   "https://justjobset.com/feed/": {
    "etag": "",
@@ -2856,19 +2876,19 @@
   },
   "https://www.amu.edu.et/": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:34:41 GMT"
+   "lm": "Tue, 29 Dec 2026 07:16:43 GMT"
   },
   "https://www.amu.edu.et/en/vacancies": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:34:42 GMT"
+   "lm": "Tue, 29 Dec 2026 07:16:44 GMT"
   },
   "https://www.astu.edu.et/": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:34:38 GMT"
+   "lm": "Tue, 29 Dec 2026 07:16:38 GMT"
   },
   "https://www.astu.edu.et/announcement/vacancies-announcements": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:34:39 GMT"
+   "lm": "Tue, 29 Dec 2026 07:16:40 GMT"
   },
   "https://www.asu.edu.et/feed/": {
    "etag": "\"483adaab48aa10b4a5cd1329a25b8cc6\"",
@@ -2908,15 +2928,15 @@
   },
   "https://www.ethiopianreporterjobs.com/": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:29:41 GMT"
+   "lm": "Tue, 29 Dec 2026 06:25:38 GMT"
   },
   "https://www.ethiopianreporterjobs.com/feed/": {
    "etag": "",
-   "lm": "Mon, 28 Dec 2026 22:29:36 GMT"
+   "lm": "Tue, 29 Dec 2026 06:25:22 GMT"
   },
   "https://www.haramaya.edu.et/feed/": {
-   "etag": "\"4e73621b803ec4ac524997a77c88e43f\"",
-   "lm": "Thu, 24 Dec 2026 12:44:59 GMT"
+   "etag": "\"632550eda0fb200dd1c85fc502db8afa\"",
+   "lm": "Tue, 29 Dec 2026 06:27:55 GMT"
   },
   "https://www.heuc.edu.et/": {
    "etag": "\"183oqbotr9hr30\"",
@@ -2993,238 +3013,6 @@
  },
  "pending": [],
  "recent": [
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 abab ababa addis association bachelor career categories computerscience deadline dec degree ena ethiopia ethiopian information junior level location naturalsciences number nurses officer people required requirements softwareengineering technolog years"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2027 ababa accountant accounting addis and bachelor career categories deadline degree engineering finance jan job legacy level location materials mid number people rel required requirements requirementseducation senior years"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 and bsc career categories communityservice construction deadline dec engineer engineering experience for good junior kokosa level location naturalsciences number people qualification required requirements socialsciences southeast wash water years"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "202 2026 ababa addis and applicants auditing bank banking betoch bsc deadline december degree experience finance for goh infor information invites job legal llb location positions qualification qualified services six systems vacancies years"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "access and communication company data develops digital driven health healthcare improve information locally opian plc quality software solutions sourced technology that"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 and applicants auditor bank betoch deadline december deposit followi following for fresh goh information job looking mobilization officer posit position positions qualified senior system the ማስታወቂያ ባንክ ቤቶች አዲስ የስራ"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 ababa addis ago and applications days december engineering enterprise friend full kerchanshe manager more plc save send share solutions technical telecom time trading view"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 ababa addis december engineering friend full kerchanshe plc save send share technical telecom time trading"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 2027 ababa addis ago all days december desk engineer engineering ethiopia friend full help january jobs more save send share technical time view"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 ababa addis ago december friend full hotel inter luxury more november officer save send share telecom time view weeks"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 ababa addis ago december erp friend full g2g more november save send share solutions specialist support telecom time training view weeks"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 ababa addis december friend full g2g november save send share solutions telecom time"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 abh applicants bachelor below computer deadline december degree diploma education information invite job level like managem meet officer partners plc position positions registration requirements science technology the tvet vacancy who would"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "and announcement bilal candidates company competent following for interested invites junior like marketing microfinance mobilization officer opera operation posi position resource secretary senior the vacancy would"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "and browse careers digital ethiopia information jobs opportunities technology"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "check directory explore listings live openings our out tech vacancies"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "advice and builder career careers change communication companies company cover development discover explore freelancing function home industry interviews jobs letters location openings remote salary search skills soft telecommunication tips transitions work workplace"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "advice and builder career careers change communication companies company cover development discover explore freelancing function home industry interviews jobs letters location openings remote salary search skills soft telecommunication tips transitions work workplace"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "computer experience graduate more science than three with years"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "blue business code codeblue commerce company computer currently ethiopian founded graduates our plc registered science services shemsusouq the tradename two under working young"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "about and configuring deployment engineer enterprise focuses for implementing infrastructure job maintaining network operation reliable responsible role sca secure senior solutions summary supporting the troubleshooting virtualization"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "center com information net technology"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2007 added and based besys business computer from helping individual information merged network organizations plc processes provider providers service since solution streamline sys systems technology trading trusted value which"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "2026 announced assistant associate available building commissioner dec driver ethiopia field for has health high job nations officer openings positions public refugees senior services the unhcr united vacancies wash"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "announcements vacancies"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "00local 2026 4th and announce bahir bahirdarunivers bdu ceremony dar event hall oct october pleased professors professorship recognition talk the thursday time university upcoming wisdom"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "advertiseme applicants arbaminch call details director doc1 download executive for interested pdf phd position positions project research sgs university vacancies vacancy"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "admin administration administrative and business competency dean development distribution executive garage human peace president property resource security service services student transportation vehicle vice"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "about administrations affairs and annual audit board contact dean exec executive facts figures guidelines home ict internal international members message office plan plans president public relations reports senate services strategic student wldu"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "cpd downloads gallery job program vacancies videos"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "cpd downloads gallery job program vacancies videos"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "cpd downloads gallery job program vacancies videos"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "cpd downloads gallery job program vacancies videos"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "cpd downloads gallery job program vacancies videos"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "academic affairs director executive for office president registrar the vice"
-  },
-  {
-   "d": "2026-12-07T23:59:35.545052+00:00",
-   "t": "academic affairs and assessment coordinate director ensuring entrusted executive facilitating for learning mandated office president reporting research running smooth studies teaching the undergraduate vice with"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "and foreign students teachers"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "and engineering maintenance service"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "announcement content detail types vacancy xml"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "and center engineering mathematics science stem technology"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "isims registrar"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "about academic admission all background bogale cred determination director directorate for keeping matters mission office operational pertaining phd records registrar registration responsible status the university vision yiheyis"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "2013 academic and calendar campus details download forms natural our pdf placement registrar science section service students university ማስታወቂያ አዲስ"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "call endobj for lang obj pdf phd positions project stream"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "311 440 595 680 841 contents encryption endobj filter flatedecode imagec imagepdf img1 length mediabox non obj page parent pdf procset research resources scanned sharp stream type vacancy xobject"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "612 843 announcement catalog contents dhi9hklfrp25 endobj im1 imagec length mediabox obj page pages parent pdf procset producer resources type vacancy xobject"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "2026 director excutive pdf position post research vacancy"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "3br 456789 announcment cdefghijstuvwxyzcdefghijst jfif jpg thumbnail vacancy"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "2022 4m5 612 792 b6q cde contents endobj font group imageb imagec imagei mediabox obj pdf procset stream structparents tabs text vacancy"
-  },
-  {
-   "d": "2026-12-08T00:03:11.629561+00:00",
-   "t": "31q0 6nerqmeljva endobj endstream jfif jll obj pdf stream vacancy yly"
-  },
-  {
-   "d": "2026-12-08T05:45:03.481710+00:00",
-   "t": "2026 ababa addis administrator and business career categories college computerscience deadline dec duties experience junior key level location medical number people required requirements respo softwareengineering system umbc universal years"
-  },
-  {
-   "d": "2026-12-08T05:45:03.481710+00:00",
-   "t": "14th 2026 ababa addis administrator ago all and apply career computer deadline december employment engineering junior level location medical minutes now office open positions save science share software system type universal view years"
-  },
-  {
-   "d": "2026-12-08T05:45:03.481710+00:00",
-   "t": "2026 afar ago contract data december development friend hours management medical more officer project purse samaritan save send share view"
-  },
-  {
-   "d": "2026-12-08T05:45:03.481710+00:00",
-   "t": "and announcement apply auditor bank betoch deposit following for goh information interested invite job like mobilization officer positi position qualified seekers senior system the vacancy vacant would"
-  },
-  {
-   "d": "2026-12-08T06:15:47.479696+00:00",
-   "t": "coming external soon vacancy"
-  },
-  {
-   "d": "2026-12-08T06:15:47.479696+00:00",
-   "t": "about advice blog candidates career companies find home job jobs post sign"
-  },
-  {
-   "d": "2026-12-08T06:15:47.479696+00:00",
-   "t": "about advice blog candidates career companies find home job jobs post sign"
-  },
-  {
-   "d": "2026-12-08T06:15:47.479696+00:00",
-   "t": "about advice blog candidates career companies find home job jobs post sign"
-  },
   {
    "d": "2026-12-08T10:59:58.588287+00:00",
    "t": "2026 ababa accountant accounting addis candidate career categories deadline dec education engineering experience finance for job junior level location number people plc position required requirement requirements strut the years"
@@ -3692,6 +3480,10 @@
   {
    "d": "2026-12-28T22:35:04.689336+00:00",
    "t": "fiber ict intracom leader rollout solutions team"
+  },
+  {
+   "d": "2026-12-29T07:17:27.704517+00:00",
+   "t": "2027 and bonga career categories center communityservice computerscience deadline dec development evaluation expertise jan learning level location meal mid monitoring number officer people requ required requirements socialsciences softwareengineeri softwareengineering years"
   }
  ],
  "seen": {
@@ -4554,6 +4346,11 @@
    "first_seen": "2026-12-28T22:35:04.689336+00:00",
    "title": "Senior Accountant at Bilcor Institute of leadership coaching and research Categories: #Accounting #Finance Location: Add",
    "url": "https://t.me/ethiojobsofficial/19236"
+  },
+  "https://t.me/ethiojobsofficial/19253": {
+   "first_seen": "2026-12-29T07:17:27.704517+00:00",
+   "title": "Monitoring, Evaluation and Learning (MEAL) Officer at Development Expertise Center (DEC) Categories: #IT #ComputerScienc",
+   "url": "https://t.me/ethiojobsofficial/19253"
   },
   "https://uog.edu.et/?page_id=52692": {
    "first_seen": "2026-12-08T00:03:11.629561+00:00",
