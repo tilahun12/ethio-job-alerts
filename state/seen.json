@@ -2634,13 +2634,77 @@
    "title": "Software Engineer IT, Computer Science... 2 hours ago by TEKHAF Trading PLC",
    "url": "https://www.ethiojobs.net/job/oFiPphKaa1-software-engineer",
    "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2027-01-02T13:48:39+00:00",
+   "deadline": "2027-01-07",
+   "it": true,
+   "location": "",
+   "positions": "",
+   "qualification": "",
+   "score": 11.0,
+   "sent": "2027-01-02T16:21:44.384575+00:00",
+   "snippet": "★ አጋር ማይክሮ ፋይናንስ የስራ ማስታወቂያ ♦ Deadline: January 7, 2027 Aggar Micro Finance S.C wants to recruit qualified applicants for the following positions. ✅ Position 1: Customer Service Officer ✅ Position 2: Senior Attorney ✅ Position 3: Attorney ✅ Position 4: Senior Strategic Partnership Developer ✅ Positi",
+   "source": "Telegram - All In One Ethio Jobs",
+   "title": "★ አጋር ማይክሮ ፋይናንስ የስራ ማስታወቂያ ♦ Deadline: January 7, 2027 Aggar Micro Finance S.C wants to recruit qualified applicants for the following posi",
+   "url": "https://t.me/AllInOneEthioJobs/4003",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2027-01-02T12:27:53+00:00",
+   "deadline": "2027-01-17",
+   "it": true,
+   "location": "Addis Ababa",
+   "positions": "",
+   "qualification": "",
+   "score": 11.0,
+   "sent": "2027-01-02T16:21:44.384575+00:00",
+   "snippet": "Marketing Officer at Worksimple Software Categories: #Sales #Marketing Location: Addis Ababa Deadline: Jan 17, 2027 Career Level: Junior Level(1-3 years) Number of people required: 1 Requirements: • Bachelor's degree.1 to 2 years of hands-on experience in digital marketing, social media management o",
+   "source": "Telegram - Ethiojobs",
+   "title": "Marketing Officer at Worksimple Software Categories: #Sales #Marketing Location: Addis Ababa Deadline: Jan 17, 2027 Career Level: Junior Lev",
+   "url": "https://t.me/ethiojobsofficial/19665",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": null,
+   "deadline": "2027-01-17",
+   "it": true,
+   "location": "",
+   "positions": "",
+   "qualification": "",
+   "score": 10.0,
+   "sent": "2027-01-02T16:21:44.384575+00:00",
+   "snippet": "Marketing Officer Marketing Officer Addis Ababa View all open positions Marketing Officer Sales and Marketing View all open positions Apply Now Save Share Location Type : Office Deadline : January 17th, 2027 Career Level : Junior Level(1-3 years) Language : 2 Employment Type : Full time Number of pe",
+   "source": "Ethiojobs",
+   "title": "Marketing Officer Sales and Marketing 4 hours ago by Worksimple Software",
+   "url": "https://www.ethiojobs.net/job/lbDIcveyG2-marketing-officer",
+   "warn": ""
+  },
+  {
+   "also_on": [],
+   "date": "2027-01-02T12:10:24+00:00",
+   "deadline": null,
+   "it": true,
+   "location": "",
+   "positions": "",
+   "qualification": "",
+   "score": 10.0,
+   "sent": "2027-01-02T16:21:44.384575+00:00",
+   "snippet": "📢 Aggar Microfinance Job Vacancy 2027 – 9 Positions 🏦 Employer: Aggar Microfinance S.C. 📌 Available Positions: 1️⃣ Customer Service Officer (4) 2️⃣ Senior Attorney (1) 3️⃣ Attorney (2) 4️⃣ Senior Strategic Partnership Developer (1) 5️⃣ Marketing Expert (1) 6️⃣ Credit and Saving Product Developer (Se",
+   "source": "Telegram - Etcareers",
+   "title": "📢 Aggar Microfinance Job Vacancy 2027 – 9 Positions 🏦 Employer: Aggar Microfinance S.C. 📌 Available Positions: 1️⃣ Customer Service Officer ",
+   "url": "https://t.me/etcareersjobs/3782",
+   "warn": ""
   }
  ],
  "health": {
   "Adama Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2653,23 +2717,21 @@
    }
   },
   "Addis Ababa Science and Technology University": {
-   "fail_since": "2027-01-02T06:34:48.194365+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
-   "next_retry": "2027-01-03T04:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Addis Ababa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2683,8 +2745,8 @@
   },
   "Admas University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2701,7 +2763,7 @@
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2027-01-01T17:31:20.209544+00:00",
    "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-03T04:34:48.194365+00:00",
+   "next_retry": "2027-01-03T14:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 3,
@@ -2715,8 +2777,8 @@
   },
   "American College of Technology": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2730,8 +2792,8 @@
   },
   "Arba Minch University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2745,8 +2807,8 @@
   },
   "Assosa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2758,8 +2820,8 @@
   },
   "Bahir Dar University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2773,8 +2835,8 @@
   },
   "Bule Hora University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2786,8 +2848,8 @@
   },
   "Debre Berhan University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2801,8 +2863,8 @@
   },
   "Debre Markos University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2816,7 +2878,7 @@
   },
   "Debre Tabor University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2828,12 +2890,11 @@
   },
   "Dilla University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
-     "fails": 5,
-     "skip_until": "2027-01-02T10:10:40.878896+00:00"
+     "fails": 0
     },
     "wp": {
      "fails": 0
@@ -2842,8 +2903,8 @@
   },
   "Dire Dawa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2855,8 +2916,8 @@
   },
   "Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2870,8 +2931,8 @@
   },
   "Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2885,8 +2946,8 @@
   },
   "Ethiopian Airlines careers (incl. Aviation University)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2901,7 +2962,7 @@
   "Ethiopian Civil Service University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "next_retry": "2027-01-02T15:31:20.209544+00:00",
+   "next_retry": "2027-01-03T14:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2915,8 +2976,8 @@
   },
   "Ethiopian Reporter Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2928,8 +2989,8 @@
   },
   "GeezJobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2943,8 +3004,8 @@
   },
   "Haramaya University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2956,8 +3017,8 @@
   },
   "Hawassa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2971,8 +3032,8 @@
   },
   "HiLCoE School of Computer Science": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2986,7 +3047,7 @@
   "Hope Enterprise University College": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3000,8 +3061,8 @@
   },
   "Jigjiga University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3015,8 +3076,8 @@
   },
   "Jimma University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3028,8 +3089,8 @@
   },
   "JustJobSet": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3041,7 +3102,7 @@
   },
   "Madda Walabu University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3053,8 +3114,8 @@
   },
   "Mekelle University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3068,8 +3129,8 @@
   },
   "Mizan-Tepi University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3083,8 +3144,8 @@
   },
   "St. Mary's University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3096,33 +3157,33 @@
   },
   "Telegram - All In One Ethio Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00"
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00"
   },
   "Telegram - Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00"
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00"
   },
   "Telegram - Ethiojob1vacancy": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00"
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00"
   },
   "Telegram - Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00"
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00"
   },
   "Telegram - Michu Jobs (#ICT)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00"
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00"
   },
   "Unity University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "next_retry": "2027-01-02T15:31:20.209544+00:00",
+   "next_retry": "2027-01-03T14:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3136,8 +3197,8 @@
   },
   "University of Gondar": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3149,8 +3210,8 @@
   },
   "Wolaita Sodo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3164,8 +3225,8 @@
   },
   "Woldia University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3180,7 +3241,7 @@
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-12T22:19:58.870527+00:00",
    "last_ok": "2026-12-12T22:19:58.870527+00:00",
-   "next_retry": "2027-01-02T15:31:20.209544+00:00",
+   "next_retry": "2027-01-03T14:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3194,8 +3255,8 @@
   },
   "Wollo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-02T06:34:48.194365+00:00",
-   "last_ok": "2027-01-02T06:34:48.194365+00:00",
+   "last_items": "2027-01-02T16:21:04.256165+00:00",
+   "last_ok": "2027-01-02T16:21:04.256165+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3209,7 +3270,7 @@
  "http_cache": {
   "https://justjobset.com/": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:12:46 GMT"
+   "lm": "Sat, 02 Jan 2027 16:12:48 GMT"
   },
   "https://justjobset.com/feed/": {
    "etag": "",
@@ -3224,8 +3285,8 @@
    "lm": ""
   },
   "https://www.admasuniversity.edu.et/": {
-   "etag": "\"6ac80f65-dc9\"",
-   "lm": "Thu, 08 Oct 2026 21:47:17 GMT"
+   "etag": "\"67aafe0f-675\"",
+   "lm": "Tue, 11 Feb 2025 07:36:47 GMT"
   },
   "https://www.admasuniversity.edu.et/feed/": {
    "etag": "\"675-62dd8e32b102a-gzip\"",
@@ -3245,19 +3306,19 @@
   },
   "https://www.amu.edu.et/": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:34:58 GMT"
+   "lm": "Sat, 02 Jan 2027 16:21:14 GMT"
   },
   "https://www.amu.edu.et/en/vacancies": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:34:58 GMT"
+   "lm": "Sat, 02 Jan 2027 16:21:15 GMT"
   },
   "https://www.astu.edu.et/": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:34:53 GMT"
+   "lm": "Sat, 02 Jan 2027 16:21:09 GMT"
   },
   "https://www.astu.edu.et/announcement/vacancies-announcements": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:34:54 GMT"
+   "lm": "Sat, 02 Jan 2027 16:21:10 GMT"
   },
   "https://www.asu.edu.et/feed/": {
    "etag": "\"483adaab48aa10b4a5cd1329a25b8cc6\"",
@@ -3273,7 +3334,7 @@
   },
   "https://www.ddu.edu.et/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 07:45:52 GMT"
+   "lm": "Sat, 02 Jan 2027 07:45:59 GMT"
   },
   "https://www.ddu.edu.et/feed/": {
    "etag": "",
@@ -3297,11 +3358,11 @@
   },
   "https://www.ethiopianreporterjobs.com/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 17:15:30 GMT"
+   "lm": "Sat, 02 Jan 2027 16:14:38 GMT"
   },
   "https://www.ethiopianreporterjobs.com/feed/": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 05:55:15 GMT"
+   "lm": "Sat, 02 Jan 2027 15:27:56 GMT"
   },
   "https://www.haramaya.edu.et/feed/": {
    "etag": "\"5878b2116335fdf93f3260f8576f6d67\"",
@@ -3329,7 +3390,7 @@
   },
   "https://www.mu.edu.et/": {
    "etag": "",
-   "lm": "Sat, 02 Jan 2027 06:34:56 GMT"
+   "lm": "Sat, 02 Jan 2027 16:21:11 GMT"
   },
   "https://www.mu.edu.et/feed/": {
    "etag": "",
@@ -3849,6 +3910,22 @@
   {
    "d": "2027-01-01T17:31:59.278734+00:00",
    "t": "15th 2027 ababa addis ago all and apply career computer deadline employment engineer engineering hours january language level location now office open plc positions save science senior share software tekhaf trading type view years"
+  },
+  {
+   "d": "2027-01-02T16:21:44.384386+00:00",
+   "t": "2027 aggar applicants attorney customer deadline developer finance following for january micro officer partnership posi positi position positions qualified recruit senior service strategic the wants ማስታወቂያ ማይክሮ አጋር የስራ ፋይናንስ"
+  },
+  {
+   "d": "2027-01-02T16:21:44.384386+00:00",
+   "t": "2027 ababa addis bachelor career categories deadline degree digital experience hands jan junior lev level location management marketing media number officer people required requirements sales social software worksimple years"
+  },
+  {
+   "d": "2027-01-02T16:21:44.384386+00:00",
+   "t": "17th 2027 ababa addis ago all and apply career deadline employment full hours january junior language level location marketing now number office officer open positions sales save share software time type view worksimple years"
+  },
+  {
+   "d": "2027-01-02T16:21:44.384386+00:00",
+   "t": "2027 aggar and attorney available credit customer developer employer expert job marketing microfinance officer partnership positions product saving senior service strategic vacancy"
   }
  ],
  "seen": {
@@ -4081,6 +4158,11 @@
    "first_seen": "2026-12-27T13:28:36.940218+00:00",
    "title": "Junior Driver Acquisition Officer Logistics, Transport... Sales and Marketing 5 hours ago by Yasu Software Develop...",
    "url": "https://www.ethiojobs.net/job/kdvmaW3CVD-junior-driver-acquisition-officer"
+  },
+  "https://ethiojobs.net/job/lbDIcveyG2-marketing-officer": {
+   "first_seen": "2027-01-02T16:21:44.384386+00:00",
+   "title": "Marketing Officer Sales and Marketing 4 hours ago by Worksimple Software",
+   "url": "https://www.ethiojobs.net/job/lbDIcveyG2-marketing-officer"
   },
   "https://ethiojobs.net/job/nRNpz1QzxF-account-manager": {
    "first_seen": "2026-12-26T10:11:27.802896+00:00",
@@ -4317,6 +4399,11 @@
    "title": "★[በ0 አመት] ኢትዮ ቴሌኮም አዲስ የስራ ማስታወቂያ ♦️ Deadline: January 07, 2027 Ethio telecom is looking for interested and qualified ap",
    "url": "https://t.me/AllInOneEthioJobs/3985"
   },
+  "https://t.me/AllInOneEthioJobs/4003": {
+   "first_seen": "2027-01-02T16:21:44.384386+00:00",
+   "title": "★ አጋር ማይክሮ ፋይናንስ የስራ ማስታወቂያ ♦ Deadline: January 7, 2027 Aggar Micro Finance S.C wants to recruit qualified applicants fo",
+   "url": "https://t.me/AllInOneEthioJobs/4003"
+  },
   "https://t.me/Ethiojob1Vacancy/45627": {
    "first_seen": "2026-12-07T23:59:35.545052+00:00",
    "title": "Bilal Microfinance -Vacancy Announcement Bilal Microfinance would like to invites competent and interested candidates fo",
@@ -4446,6 +4533,11 @@
    "first_seen": "2026-12-30T17:05:24.064101+00:00",
    "title": "📢 National Election Board of Ethiopia (NEBE) – 5 Job Vacancies 📍 Location: Addis Ababa 🎓 Qualifications: BA/MA/BSc in re",
    "url": "https://t.me/etcareersjobs/3770"
+  },
+  "https://t.me/etcareersjobs/3782": {
+   "first_seen": "2027-01-02T16:21:44.384386+00:00",
+   "title": "📢 Aggar Microfinance Job Vacancy 2027 – 9 Positions 🏦 Employer: Aggar Microfinance S.C. 📌 Available Positions: 1️⃣ Custo",
+   "url": "https://t.me/etcareersjobs/3782"
   },
   "https://t.me/ethiojobsofficial/18090": {
    "first_seen": "2026-12-07T23:59:35.545052+00:00",
@@ -4831,6 +4923,11 @@
    "first_seen": "2027-01-01T17:31:59.278734+00:00",
    "title": "Senior Database Administrator for Head Office, Addis Ababa at Dashen Bank S.C Categories: #IT #ComputerScience #Software",
    "url": "https://t.me/ethiojobsofficial/19642"
+  },
+  "https://t.me/ethiojobsofficial/19665": {
+   "first_seen": "2027-01-02T16:21:44.384386+00:00",
+   "title": "Marketing Officer at Worksimple Software Categories: #Sales #Marketing Location: Addis Ababa Deadline: Jan 17, 2027 Care",
+   "url": "https://t.me/ethiojobsofficial/19665"
   },
   "https://uog.edu.et/?page_id=52692": {
    "first_seen": "2026-12-08T00:03:11.629561+00:00",
