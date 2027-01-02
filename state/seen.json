@@ -2639,8 +2639,8 @@
  "health": {
   "Adama Science and Technology University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2653,21 +2653,23 @@
    }
   },
   "Addis Ababa Science and Technology University": {
+   "fail_since": "2027-01-02T06:34:48.194365+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2027-01-01T23:46:57.734370+00:00",
    "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "next_retry": "2027-01-03T04:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 0
+     "fails": 1
     },
     "wp": {
-     "fails": 0
+     "fails": 1
     }
    }
   },
   "Addis Ababa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2682,7 +2684,7 @@
   "Admas University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2699,7 +2701,7 @@
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2027-01-01T17:31:20.209544+00:00",
    "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-02T21:46:57.734370+00:00",
+   "next_retry": "2027-01-03T04:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 3,
@@ -2713,8 +2715,8 @@
   },
   "American College of Technology": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2728,8 +2730,8 @@
   },
   "Arba Minch University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2743,8 +2745,8 @@
   },
   "Assosa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2756,8 +2758,8 @@
   },
   "Bahir Dar University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2771,8 +2773,8 @@
   },
   "Bule Hora University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2784,8 +2786,8 @@
   },
   "Debre Berhan University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2799,8 +2801,8 @@
   },
   "Debre Markos University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2814,36 +2816,34 @@
   },
   "Debre Tabor University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Dilla University": {
-   "fail_since": "2027-01-01T23:46:57.734370+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-02T21:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 5,
      "skip_until": "2027-01-02T10:10:40.878896+00:00"
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Dire Dawa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2855,8 +2855,8 @@
   },
   "Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2870,8 +2870,8 @@
   },
   "Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2885,8 +2885,8 @@
   },
   "Ethiopian Airlines careers (incl. Aviation University)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2914,26 +2914,22 @@
    }
   },
   "Ethiopian Reporter Jobs": {
-   "fail_since": "2027-01-01T23:46:57.734370+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-02T21:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "GeezJobs": {
-   "fail_since": "2027-01-01T23:46:57.734370+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-02T21:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2947,8 +2943,8 @@
   },
   "Haramaya University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -2960,8 +2956,8 @@
   },
   "Hawassa University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2975,8 +2971,8 @@
   },
   "HiLCoE School of Computer Science": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -2990,7 +2986,7 @@
   "Hope Enterprise University College": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
    "last_items": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3004,8 +3000,8 @@
   },
   "Jigjiga University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3019,8 +3015,8 @@
   },
   "Jimma University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3032,8 +3028,8 @@
   },
   "JustJobSet": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3044,23 +3040,21 @@
    }
   },
   "Madda Walabu University": {
-   "fail_since": "2027-01-01T23:46:57.734370+00:00",
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_ok": "2027-01-01T17:31:20.209544+00:00",
-   "next_retry": "2027-01-02T21:46:57.734370+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Mekelle University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3074,8 +3068,8 @@
   },
   "Mizan-Tepi University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3089,41 +3083,41 @@
   },
   "St. Mary's University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Telegram - All In One Ethio Jobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00"
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00"
   },
   "Telegram - Etcareers": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00"
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00"
   },
   "Telegram - Ethiojob1vacancy": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00"
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00"
   },
   "Telegram - Ethiojobs": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00"
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00"
   },
   "Telegram - Michu Jobs (#ICT)": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00"
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00"
   },
   "Unity University": {
    "fail_since": "2026-12-07T23:58:19.111441+00:00",
@@ -3142,21 +3136,21 @@
   },
   "University of Gondar": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T17:31:20.209544+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 1
+     "fails": 0
     },
     "wp": {
-     "fails": 1
+     "fails": 0
     }
    }
   },
   "Wolaita Sodo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 6,
@@ -3170,14 +3164,14 @@
   },
   "Woldia University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T07:03:28.068699+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
-     "fails": 2
+     "fails": 0
     },
     "wp": {
-     "fails": 2
+     "fails": 0
     }
    }
   },
@@ -3200,8 +3194,8 @@
   },
   "Wollo University": {
    "first_seen": "2026-12-07T23:58:19.111441+00:00",
-   "last_items": "2027-01-01T23:46:57.734370+00:00",
-   "last_ok": "2027-01-01T23:46:57.734370+00:00",
+   "last_items": "2027-01-02T06:34:48.194365+00:00",
+   "last_ok": "2027-01-02T06:34:48.194365+00:00",
    "probes": {
     "feed": {
      "fails": 0
@@ -3215,7 +3209,7 @@
  "http_cache": {
   "https://justjobset.com/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 22:12:48 GMT"
+   "lm": "Sat, 02 Jan 2027 06:12:46 GMT"
   },
   "https://justjobset.com/feed/": {
    "etag": "",
@@ -3230,8 +3224,8 @@
    "lm": ""
   },
   "https://www.admasuniversity.edu.et/": {
-   "etag": "\"67aafe0f-675\"",
-   "lm": "Tue, 11 Feb 2025 07:36:47 GMT"
+   "etag": "\"6ac80f65-dc9\"",
+   "lm": "Thu, 08 Oct 2026 21:47:17 GMT"
   },
   "https://www.admasuniversity.edu.et/feed/": {
    "etag": "\"675-62dd8e32b102a-gzip\"",
@@ -3251,19 +3245,19 @@
   },
   "https://www.amu.edu.et/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:47:08 GMT"
+   "lm": "Sat, 02 Jan 2027 06:34:58 GMT"
   },
   "https://www.amu.edu.et/en/vacancies": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:47:09 GMT"
+   "lm": "Sat, 02 Jan 2027 06:34:58 GMT"
   },
   "https://www.astu.edu.et/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:47:04 GMT"
+   "lm": "Sat, 02 Jan 2027 06:34:53 GMT"
   },
   "https://www.astu.edu.et/announcement/vacancies-announcements": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 23:47:04 GMT"
+   "lm": "Sat, 02 Jan 2027 06:34:54 GMT"
   },
   "https://www.asu.edu.et/feed/": {
    "etag": "\"483adaab48aa10b4a5cd1329a25b8cc6\"",
@@ -3307,7 +3301,7 @@
   },
   "https://www.ethiopianreporterjobs.com/feed/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 17:12:20 GMT"
+   "lm": "Sat, 02 Jan 2027 05:55:15 GMT"
   },
   "https://www.haramaya.edu.et/feed/": {
    "etag": "\"5878b2116335fdf93f3260f8576f6d67\"",
@@ -3335,7 +3329,7 @@
   },
   "https://www.mu.edu.et/": {
    "etag": "",
-   "lm": "Fri, 01 Jan 2027 17:31:28 GMT"
+   "lm": "Sat, 02 Jan 2027 06:34:56 GMT"
   },
   "https://www.mu.edu.et/feed/": {
    "etag": "",
@@ -3358,7 +3352,7 @@
    "lm": "Wed, 16 Dec 2026 09:18:46 GMT"
   },
   "https://www.smuc.edu.et/": {
-   "etag": "\"2442-1798648743;gz\"",
+   "etag": "\"3329-1798861909;gz\"",
    "lm": ""
   },
   "https://www.smuc.edu.et/feed/": {
@@ -3374,12 +3368,12 @@
    "lm": "Sat, 12 Dec 2026 22:11:39 GMT"
   },
   "https://www.wldu.edu.et/": {
-   "etag": "\"95282-1798203636;gz\"",
+   "etag": "\"39-1798845981;gz\"",
    "lm": ""
   },
   "https://www.wldu.edu.et/feed/": {
-   "etag": "\"70b7c3b1a9f24c3a19037f6d77436c80\"",
-   "lm": "Wed, 02 Dec 2026 13:27:01 GMT"
+   "etag": "\"25e9b6c78f8593641f586c981be8bf41\"",
+   "lm": "Fri, 01 Jan 2027 16:49:41 GMT"
   },
   "https://www.wu.edu.et/feed/": {
    "etag": "\"507fb9758376238a5b79c2e9d2b27883\"",
@@ -3388,18 +3382,6 @@
  },
  "pending": [],
  "recent": [
-  {
-   "d": "2026-12-12T05:55:30.718876+00:00",
-   "t": "2026 ababa addis africa applicants apply commission deadline december duration economic employment for ict internship invites location months nations qualified support the type uneca united unpaid"
-  },
-  {
-   "d": "2026-12-12T05:55:30.718876+00:00",
-   "t": "2026 ababa addis africa and commission december economic ethiopia for ict internship maintenance nations network site support united upgrade works"
-  },
-  {
-   "d": "2026-12-12T05:55:30.718876+00:00",
-   "t": "2027 ababa addis career categories channel deadline electronics experience jan keshi lead level location management manager marketing member mid number one people plc required requirements sales solutions years"
-  },
   {
    "d": "2026-12-12T22:20:35.313959+00:00",
    "t": "2026 ababa accountin accounting addis bachelor career cashier categories city company cover deadline dec degree diploma educational finance gelan kerchanshe level location maternity mid number people qualification required requirements shger trading years"
